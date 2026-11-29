@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-11-29</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Claude</category><category>Agent</category><category>LLM</category><category>模型</category><category>安全</category>
+      <description>今天的热度已从“把经验打包成技能”转向“把软件接入 agent 的最后一公里”：CLI-Anything 以 67563 星、单日 +561 打出“让所有软件原生支持 agent”的口号，思路是复用 CLI 这个最古老也最稳定的接口，而不再为每个应用重写一套 SDK 或插件。Cursor 的 plugins 仓库也顺手涨了 215 星，说明配套规范而非单个工具正成为竞争焦点。值得警惕的是 HN 上 258 分的 GGUF 恶意模型事件：Hugging Face 上带隐藏恶意代码的模型已波及 2400 名受害者，权重文件本质上就是可执行供应链，下载即部署的习惯该改。superpowers 单日 +819、总数 329151，反映方法论层仍在被快速采纳，但它和 CLI 路线之间其实存在取舍：技能框架要求 agent 深度理解上下文，CLI 封装则追求零适配成本，两者会长期并存。给开发者一句实在话：从外部拿模型和技能包时，先跑一次隔离沙箱和哈希比对，再谈集成效率。</description>
+    </item>
     <item>
       <title>每日科技简报 2026-11-28</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -162,14 +170,6 @@ AI 侧更值得盯的是 HN 上那篇 895 分的“LLM agent 为母公司而非�
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
       <category>Claude</category><category>Agent</category><category>LLM</category><category>开源</category><category>推理</category>
       <description>今天最突出的信号是“智能体基础设施正在被平台方亲自补齐”：anthropics/skills 以 190979 stars、单日新增 1038 冲上榜首，配套的 claude-quickstarts 也有 20018 stars、新增 551，说明开发者不再只满足于调用 API，而是开始系统性沉淀可复用的技能与脚手架。meta/astryx 单日暴涨 3278、总数 20060，主打“完全可定制且面向智能体”的设计系统，这条线更值得留意——前端界面正在被重新定义为智能体的输出层，而不只是给人看的页面。另一个有趣对照来自 AI 侧：Claude Fable 5.2 在 Artificial Analysis 拿下 65 分、创下新高（HN 270 分），能力榜单继续刷新；但同一时间那条“100% AI 强制一年后没人看得懂我们代码”（HN 90 分）同样被顶上热榜，能力上限与可维护性下限正被同时讨论。建议开发者从今天起给每个 AI 生成的模块留一份“人类可读的意图说明”，把它当成交付物的一部分，而不是事后补的文档——代码可以外包给模型，理解不能。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-11-09</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Claude</category><category>Agent</category><category>LLM</category><category>开源</category><category>GPU</category>
-      <description>热度榜今天透露出另一种“两线并行”：一条是抓取与自动化工具依旧吸睛，sherlock 以 103750 stars、今日新增 2373 稳居榜首，说明用户名跨平台追踪这类需求常年存在；另一条是基础设施层在悄悄补课，NVIDIA 的 Kubernetes 管理平面 nvke 仅 872 stars 却单日涨 345，增速比例远高于前者，反映裸金属上调度 GPU 的运维缺口正被认真对待。AI 侧最耐人寻味的不是“告别 Claude”的 702 分，而是高盛把 Claude Code 从银行家和交易员手中撤回的 604 分——同一工具在个人开发者那里被追捧，在受监管机构却因权限与审计被收走，工具的能力边界正让位于组织可控性边界。叠加药企 CEO 对“AI 治愈疾病”的怀疑（89 分），可以看出叙事热度与落地信任之间的落差在扩大。建议开发者在选型时把“退出成本”写进评估清单：能否自托管、数据流向是否可审计、模型替换是否只改一层适配，比追逐今日 star 增量更能决定半年后是否被卡住。</description>
     </item>
   </channel>
 </rss>

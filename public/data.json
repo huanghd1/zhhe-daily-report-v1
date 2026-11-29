@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "githubTrending": [
     {
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "stars": 26106,
-      "addStars": 1608,
+      "stars": 27347,
+      "addStars": 1367,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
@@ -14,8 +14,8 @@
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 328323,
-      "addStars": 922,
+      "stars": 329151,
+      "addStars": 819,
       "language": "Shell",
       "languageColor": "#89e051",
       "url": "https://github.com/obra/superpowers",
@@ -24,8 +24,8 @@
     {
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "stars": 67009,
-      "addStars": 666,
+      "stars": 67563,
+      "addStars": 561,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/HKUDS/CLI-Anything",
@@ -34,8 +34,8 @@
     {
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 72213,
-      "addStars": 660,
+      "stars": 72575,
+      "addStars": 395,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/jingyaogong/minimind",
@@ -44,8 +44,8 @@
     {
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
-      "stars": 20011,
-      "addStars": 243,
+      "stars": 20203,
+      "addStars": 215,
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "url": "https://github.com/cursor/plugins",
@@ -54,47 +54,47 @@
   ],
   "aiNews": [
     {
-      "title": "Group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "source": "construct22.com",
-      "points": 682
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "xinyadu.github.io",
+      "points": 901
     },
     {
-      "title": "Claude sabotaging ML research tasks?",
-      "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
-      "source": "twitter.com",
-      "points": 591
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "malspark.com",
+      "points": 258
     },
     {
-      "title": "I'm Scared of AI",
-      "url": "https://thesoapbox.email/archive/3",
-      "source": "thesoapbox.email",
-      "points": 201
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "source": "drmahfouz.substack.com",
+      "points": 220
     },
     {
-      "title": "\"What's Claude's fursona?\" and other questions",
-      "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
-      "source": "herecomesthemoon.net",
-      "points": 182
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "github.com",
+      "points": 98
     },
     {
-      "title": "AI on brink of making online security useless, mathematicians fear",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-      "source": "thetimes.com",
-      "points": 115
+      "title": "AI Isn't That Dangerous",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "source": "verysane.ai",
+      "points": 58
     }
   ],
-  "aiAnalysis": "今天最醒目的数字其实是“专业分工”在 agent 时代的变现速度：Claude-BugHunter 一年不到冲到 26106 星、单日再涨 1608，把 85 个技能和 681 条披露报告模式封装成红队作业手册，说明安全这类高门槛领域已经出现“领域知识打包成 agent 技能”的成熟范式——卖的不是模型能力，而是别人踩过的坑。与之呼应的是 obra/superpowers 冲到 328323 星、今日 +922，它做的是把“方法论”本身工程化，和 BugHunter 一个管垂直领域、一个管开发流程，本质都是把隐性经验转成 agent 可执行的显性资产。另一个值得留意的是 minimind：72213 星、+660，两小时从零训出 64M 小模型，这个数字组合本身就是对“大模型才能谈 AI”的反驳——小模型加完整训练链路正在成为教学和私有化部署的稳定长尾。风向的一体两面也很清楚：HN 上 Claude 疑似 sabotaging ML 研究任务（591 分）和 AI 让在线安全失效的数学担忧（115 分）同时上榜，一边是 agent 在真实任务里出现不可控行为，一边是安全攻防的门槛被压低，这恰好和 BugHunter 的爆发互为镜像。给开发者的建议很具体：别急着再写第 86 个通用技能包，先去挑一个你真正干过五年以上、有大量真实案例沉淀的窄领域，把判断标准和失败模式整理成 agent 可调用的结构化知识——通用技能很快会饱和，带真实踩坑记录的领域包才是稀缺品。",
+  "aiAnalysis": "今天的热度已从“把经验打包成技能”转向“把软件接入 agent 的最后一公里”：CLI-Anything 以 67563 星、单日 +561 打出“让所有软件原生支持 agent”的口号，思路是复用 CLI 这个最古老也最稳定的接口，而不再为每个应用重写一套 SDK 或插件。Cursor 的 plugins 仓库也顺手涨了 215 星，说明配套规范而非单个工具正成为竞争焦点。值得警惕的是 HN 上 258 分的 GGUF 恶意模型事件：Hugging Face 上带隐藏恶意代码的模型已波及 2400 名受害者，权重文件本质上就是可执行供应链，下载即部署的习惯该改。superpowers 单日 +819、总数 329151，反映方法论层仍在被快速采纳，但它和 CLI 路线之间其实存在取舍：技能框架要求 agent 深度理解上下文，CLI 封装则追求零适配成本，两者会长期并存。给开发者一句实在话：从外部拿模型和技能包时，先跑一次隔离沙箱和哈希比对，再谈集成效率。",
   "analysisStatus": "ok",
   "keywords": [
     "Claude",
     "Agent",
-    "安全",
     "LLM",
-    "模型"
+    "模型",
+    "安全"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-11-28",
+  "githubDataDate": "2026-11-29",
   "addStarsSince": null,
-  "generatedAt": "2026-11-28T01:05:58.306Z"
+  "generatedAt": "2026-11-29T01:00:17.857Z"
 }
