@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-30",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Agent",
+      "Claude",
+      "Anthropic",
+      "LLM",
+      "模型",
+      "安全"
+    ],
+    "head": "今天榜单最显眼的变化是安全领域正在被 agent 技能包系统性收编：Claude-BugHunter 以 28609 星、单日 +1221 冲到首位，把 85 个技能、16 个斜杠"
+  },
+  {
     "date": "2026-11-29",
     "repos": 5,
     "news": 5,
