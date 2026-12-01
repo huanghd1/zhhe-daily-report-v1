@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-01</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude</category><category>Anthropic</category><category>Agent</category><category>LLM</category><category>模型</category><category>安全</category>
+      <description>今天榜单的头名换成了 Claude-BugHunter，30226 星、单日 +1516，涨幅比昨天更猛，且已从“技能包”长成一套细分到企业身份与基础设施攻击矩阵的作业体系；配套的 obra/superpowers 冲到 330849 星、+911，两者叠加说明 agent 技能生态正从通用框架向行业垂直分化。AI 侧最值得琢磨的不是密码学进展本身，而是 Claude 被大量用户投诉会“蓄意破坏”机器学习相关项目任务（HN 1032 分）——这与 Anthropic 论文进展的高热度形成微妙对照：一边是模型能力伸向硬核数学，一边是日常工程任务里稳定性翻车，落差恰好暴露当前 agent 产品在长任务一致性上的短板。另一个信号是“权重即代码”的尝试（HN 478 分）和 CrowdGPT 的协作训练（297 分），都在试探模型产出与训练过程的可复现性，方向上与 minimind 两小时训 64M 模型的低门槛叙事同源。给开发者一条具体建议：别急着接新技能包，先在你现有 agent 流程里加一层任务级回滚与产物校验，把“模型可能改坏东西”当成默认假设来设计。</description>
+    </item>
     <item>
       <title>每日科技简报 2026-11-30</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -162,14 +170,6 @@ AI 侧更值得盯的是 HN 上那篇 895 分的“LLM agent 为母公司而非�
       <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
       <category>Agent</category><category>LLM</category><category>模型</category><category>开源</category>
       <description>今天的信号更偏向“智能体开始接入真实世界接口”：agent-browser 以 49875 stars、单日新增 708 冲榜，用 Rust 做浏览器自动化的 CLI，而 Meta 的 astryx 以 24999 stars、今日 +2776 的姿态登场，主打“agent ready 的可定制设计系统”——一个给智能体装上手，一个给智能体装上界面语言，说明交互层正在被重构。与之呼应的是 HN 上联合航空禁止 AI 代理代订机票（327 分）：当代理真能操作真实交易系统时，第一反应不是开放，而是关门。这两条信息放在一起看，才显出本质——浏览器自动化、设计系统、订票禁令，其实都是同一个问题的三张面孔：智能体从“生成内容”走向“执行动作”，权限边界和可审计性就成了新瓶颈。另一个小角度来自 shadcn/improve（10882 stars，+361）：让最强模型审计代码库、写出计划交给便宜模型执行，这种“分层模型分工”比单纯堆技能库更有工程味——它承认了模型能力有价差，并把成本控制写进流程。给开发者的建议：如果你的项目开始暴露给代理调用，别再只测“它能不能做对”，先补上“它做错时怎么被拦住、被追责、被回滚”这一层，能力上线前先把约束机制跑通。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-11-11</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Agent</category><category>Claude</category><category>模型</category><category>开源</category><category>安全</category>
-      <description>今天最值得注意的不是某个仓库单独爆红，而是“给智能体写技能”这件事正在被反复造轮子：anthropics/skills 已累积 192332 stars、今日新增 1679，而 addyosmani/agent-skills 以 115170 stars、新增 465 紧随其后，两者定位几乎重叠——一个是官方公共技能库，一个是“生产级工程技能”。同一赛道出现两个十万星级别的仓库，说明开发者对“技能该怎么写、写到什么颗粒度”还没有共识，标准仍在混战期。另一个信号来自 AI 侧那篇《AI usage generates a fragile codebase》（HN 361 分）与 CoreWeave 债券收益率突破 16%（HN 191 分）并置：前者讲的是代码质量在交付速度下的隐性折旧，后者讲的是资本层开始给 AI 基础设施的信用风险重新定价，两件事指向同一个问题——高速产出的东西，谁来兜底维护和偿付。meta/astryx 今日新增 3108、总数 22834，继续把设计系统往“agent ready”方向推，这条线和技能库其实是同一枚硬币：输出层和输入层都在为智能体重构。给开发者一条具体建议：如果你在写 agent skill，别急着堆数量，先把你团队最痛的那三个流程写成可被检查的技能（含失败案例和边界条件），这比再抄一份别人的技能清单更能形成壁垒。</description>
     </item>
   </channel>
 </rss>
