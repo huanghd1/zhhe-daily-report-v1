@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-02",
+  "githubTrending": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": 31812,
+      "addStars": 1587,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "rankDelta": 0
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 330616,
+      "addStars": 1022,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/obra/superpowers",
+      "rankDelta": 0
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars": 69456,
+      "addStars": 618,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "rankDelta": 0
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": 74317,
+      "addStars": 699,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/jingyaogong/minimind",
+      "rankDelta": 0
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 20864,
+      "addStars": 228,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/cursor/plugins",
+      "rankDelta": 0
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Anthropic suspended us in the busiest week of the year",
+      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "source": "weli.dev",
+      "points": 440
+    },
+    {
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "source": "requesty.ai",
+      "points": 334
+    },
+    {
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "lkml.iu.edu",
+      "points": 216
+    },
+    {
+      "title": "From one Claude Code session to a team of agents",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "source": "rjcorwin.github.io",
+      "points": 59
+    },
+    {
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "source": "gomodel.enterpilot.io",
+      "points": 57
+    }
+  ],
+  "aiAnalysis": "今天最值得注意的信号来自基础设施层而非模型层：Claude 的 5 分钟 prompt 缓存对上 GPT 的 30 分钟（HN 334 分），把一个常被忽视的工程取舍摆上了台面——缓存过期策略直接决定多轮 agent 任务的实际成本，5 分钟窗口意味着稍有停顿就要重新计费，这对长流程的 bug 挖掘、代码审查这类 skill 驱动的工作流是实打实的负担。与此同时，GoModel 以 LiteLLM 替代者的姿态出现（HN 57 分），加上 Anthropic 在一年最忙的一周暂停用户服务（HN 440 分），共同说明一件事：agent 生态的瓶颈正从“能不能做”转向“跑得稳不稳、算不算得起”。开源侧，Claude-BugHunter 单日再涨 1587、总量 31812，superpowers 已达 330616 星，垂直技能包仍在野蛮扩张，但真正稀缺的是背后那层可靠的调用与计费基建。建议开发者在搭建多 agent 流水线前，先把缓存 TTL 和重试成本算进架构设计，别让一次五分钟的停顿吃掉整轮推理预算。",
+  "analysisStatus": "ok",
+  "keywords": [
+    "Claude",
+    "Agent",
+    "Anthropic",
+    "LLM",
+    "模型",
+    "开源"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-02",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-02T01:53:54.815Z"
+}
