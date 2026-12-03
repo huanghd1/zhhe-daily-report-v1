@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-03",
+  "githubTrending": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "stars": 33241,
+      "addStars": 1595,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "rankDelta": 0
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 331495,
+      "addStars": 973,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/obra/superpowers",
+      "rankDelta": 0
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "stars": 70017,
+      "addStars": 577,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "rankDelta": 0
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "stars": 74861,
+      "addStars": 557,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/jingyaogong/minimind",
+      "rankDelta": 0
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 21118,
+      "addStars": 232,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/cursor/plugins",
+      "rankDelta": 0
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "dwarkesh.com",
+      "points": 544
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "lists.zx2c4.com",
+      "points": 479
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "source": "eugenrochko.com",
+      "points": 470
+    },
+    {
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source": "zmievsa.org",
+      "points": 347
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source": "gamemaker.io",
+      "points": 206
+    }
+  ],
+  "aiAnalysis": "今天的热度中心从“怎么调模型”转向了“怎么让软件被 agent 真正调用”。CLI-Anything 单日新增 577、总量达到 70017 星，其野心写得很直白：让所有软件都成为 agent 原生；cursor/plugins 也以 21118 星和 232 的日增表明，插件与技能正在从社区自发走向官方规范化。另一条线索是成本与自持：minimind 两小时从零训出 64M 小模型，累计 74861 星，提醒人们并非所有任务都需要调用大厂 API。HN 上《The bitter lesson ate your AI factory》（347 分）与“Anthropic 和 OpenAI 应公开内部模型”（544 分）则从两个方向戳同一个痛点——当能力被少数闭源模型垄断，所谓 AI 工厂很可能只是别人的租户。相对值得关注的是 CLI-Anything：它试图把命令行这个最古老的接口变成 agent 的通用入口，若生态跟上，工具接入的边际成本会显著下降。建议开发者本周挑一个自己高频使用的内部工具，先把它包成一条稳定、可幂等重试的 CLI 命令，再考虑接 agent——接口的确定性比模型选型更早决定成败。",
+  "analysisStatus": "ok",
+  "keywords": [
+    "Agent",
+    "模型",
+    "Claude",
+    "Anthropic",
+    "OpenAI",
+    "LLM"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-03",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-03T02:11:41.523Z"
+}

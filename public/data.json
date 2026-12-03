@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "githubTrending": [
     {
       "name": "elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "stars": 31812,
-      "addStars": 1587,
+      "stars": 33241,
+      "addStars": 1595,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
@@ -14,8 +14,8 @@
     {
       "name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 330616,
-      "addStars": 1022,
+      "stars": 331495,
+      "addStars": 973,
       "language": "Shell",
       "languageColor": "#89e051",
       "url": "https://github.com/obra/superpowers",
@@ -24,8 +24,8 @@
     {
       "name": "HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "stars": 69456,
-      "addStars": 618,
+      "stars": 70017,
+      "addStars": 577,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/HKUDS/CLI-Anything",
@@ -34,8 +34,8 @@
     {
       "name": "jingyaogong/minimind",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 74317,
-      "addStars": 699,
+      "stars": 74861,
+      "addStars": 557,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/jingyaogong/minimind",
@@ -44,8 +44,8 @@
     {
       "name": "cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
-      "stars": 20864,
-      "addStars": 228,
+      "stars": 21118,
+      "addStars": 232,
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "url": "https://github.com/cursor/plugins",
@@ -54,48 +54,48 @@
   ],
   "aiNews": [
     {
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "source": "weli.dev",
-      "points": 440
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "dwarkesh.com",
+      "points": 544
     },
     {
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "source": "requesty.ai",
-      "points": 334
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "lists.zx2c4.com",
+      "points": 479
     },
     {
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "source": "lkml.iu.edu",
-      "points": 216
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "source": "eugenrochko.com",
+      "points": 470
     },
     {
-      "title": "From one Claude Code session to a team of agents",
-      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
-      "source": "rjcorwin.github.io",
-      "points": 59
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "source": "zmievsa.org",
+      "points": 347
     },
     {
-      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "url": "https://gomodel.enterpilot.io/",
-      "source": "gomodel.enterpilot.io",
-      "points": 57
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "source": "gamemaker.io",
+      "points": 206
     }
   ],
-  "aiAnalysis": "今天最值得注意的信号来自基础设施层而非模型层：Claude 的 5 分钟 prompt 缓存对上 GPT 的 30 分钟（HN 334 分），把一个常被忽视的工程取舍摆上了台面——缓存过期策略直接决定多轮 agent 任务的实际成本，5 分钟窗口意味着稍有停顿就要重新计费，这对长流程的 bug 挖掘、代码审查这类 skill 驱动的工作流是实打实的负担。与此同时，GoModel 以 LiteLLM 替代者的姿态出现（HN 57 分），加上 Anthropic 在一年最忙的一周暂停用户服务（HN 440 分），共同说明一件事：agent 生态的瓶颈正从“能不能做”转向“跑得稳不稳、算不算得起”。开源侧，Claude-BugHunter 单日再涨 1587、总量 31812，superpowers 已达 330616 星，垂直技能包仍在野蛮扩张，但真正稀缺的是背后那层可靠的调用与计费基建。建议开发者在搭建多 agent 流水线前，先把缓存 TTL 和重试成本算进架构设计，别让一次五分钟的停顿吃掉整轮推理预算。",
+  "aiAnalysis": "今天的热度中心从“怎么调模型”转向了“怎么让软件被 agent 真正调用”。CLI-Anything 单日新增 577、总量达到 70017 星，其野心写得很直白：让所有软件都成为 agent 原生；cursor/plugins 也以 21118 星和 232 的日增表明，插件与技能正在从社区自发走向官方规范化。另一条线索是成本与自持：minimind 两小时从零训出 64M 小模型，累计 74861 星，提醒人们并非所有任务都需要调用大厂 API。HN 上《The bitter lesson ate your AI factory》（347 分）与“Anthropic 和 OpenAI 应公开内部模型”（544 分）则从两个方向戳同一个痛点——当能力被少数闭源模型垄断，所谓 AI 工厂很可能只是别人的租户。相对值得关注的是 CLI-Anything：它试图把命令行这个最古老的接口变成 agent 的通用入口，若生态跟上，工具接入的边际成本会显著下降。建议开发者本周挑一个自己高频使用的内部工具，先把它包成一条稳定、可幂等重试的 CLI 命令，再考虑接 agent——接口的确定性比模型选型更早决定成败。",
   "analysisStatus": "ok",
   "keywords": [
-    "Claude",
     "Agent",
-    "Anthropic",
-    "LLM",
     "模型",
-    "开源"
+    "Claude",
+    "Anthropic",
+    "OpenAI",
+    "LLM"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-02",
+  "githubDataDate": "2026-12-03",
   "addStarsSince": null,
-  "generatedAt": "2026-12-02T01:53:54.815Z"
+  "generatedAt": "2026-12-03T02:11:41.523Z"
 }

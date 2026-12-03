@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-03",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Agent",
+      "模型",
+      "Claude",
+      "Anthropic",
+      "OpenAI",
+      "LLM"
+    ],
+    "head": "今天的热度中心从“怎么调模型”转向了“怎么让软件被 agent 真正调用”。CLI-Anything 单日新增 577、总量达到 70017 星，其野心写得很直白：让所有软件都成为"
+  },
+  {
     "date": "2026-12-02",
     "repos": 5,
     "news": 5,
