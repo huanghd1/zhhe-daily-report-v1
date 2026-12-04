@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-04",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Claude",
+      "Agent"
+    ],
+    "head": "今天的热度透露出一个转向：AI 正从“能力竞赛”进入“责任与制度”的讨论层面。GitHub 榜单上，thesysdev/openui 以 16772 星、日增 222 推进“生成式"
+  },
+  {
     "date": "2026-12-03",
     "repos": 5,
     "news": 5,
