@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-05",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Claude",
+      "Agent",
+      "LLM"
+    ],
+    "head": "今天的榜单里，mattpocock/skills 以近 34 万星、日增 694 的成绩格外醒目，它其实是一份直接来自作者 .agents 目录的工程师技能配置，说明社区已把“代理"
+  },
+  {
     "date": "2026-12-04",
     "repos": 5,
     "news": 5,
