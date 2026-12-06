@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Claude",
+      "Anthropic",
+      "Agent",
+      "LLM",
+      "OpenAI",
+      "DeepSeek"
+    ],
+    "head": "今天榜单最值得琢磨的一组对照，是“纪律”与“工具”两条线。Infisical 以 32135 stars、日增 499 挤进前列，它做的是 secrets、证书、访问权限和 AI "
+  },
+  {
     "date": "2026-12-05",
     "repos": 5,
     "news": 5,
