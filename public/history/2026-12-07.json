@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-07",
+  "githubTrending": [
+    {
+      "name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 54899,
+      "addStars": 1170,
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "url": "https://github.com/Niko1221/Strata",
+      "rankDelta": null
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": 91867,
+      "addStars": 276,
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "rankDelta": 3
+    },
+    {
+      "name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": 24849,
+      "addStars": 306,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/jundot/omlx",
+      "rankDelta": -1
+    },
+    {
+      "name": "jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "stars": 3617,
+      "addStars": 304,
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "url": "https://github.com/jesdga95/basalt",
+      "rankDelta": null
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 32742,
+      "addStars": 702,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/Infisical/infisical",
+      "rankDelta": -4
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "gist.github.com",
+      "points": 905
+    },
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "source": "twitter.com",
+      "points": 337
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "source": "reuters.com",
+      "points": 276
+    },
+    {
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "source": "studybolt.ai",
+      "points": 102
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "source": "vectoral.com",
+      "points": 97
+    }
+  ],
+  "aiAnalysis": "今天榜单最鲜明的一个信号是“本地推理引擎”扎堆上榜，而不是模型本身。Strata 一天涨了 1170 stars、总星数已达 54899，主打一个安装包覆盖 Windows、Linux、Mac，且同时支持 Intel、AMD、Nvidia 和 Apple 硬件；omlx 以 24849 stars、日增 306 专攻 Apple Silicon，把连续批处理和 SSD 缓存做进菜单栏工具；basalt 虽然只有 3617 stars，但日增 304，明确面向 NVIDIA Blackwell 优化。三家都在做同一件事——把“跑得动”的最后一公里按硬件平台拆开打磨，而不是追求通用抽象。这说明本地推理的竞争已从模型格式转向硬件适配与调度细节，谁的缓存策略和批处理更贴合某类芯片，谁就能获得关注。AI 侧，HN 上 905 分的“LLM UI smells”和 337 分的“Claude 消耗你自己的 token 准备 bug 报告”放在一起看很有意思：前者在讨论交互层面的坏味道，后者则指向一个成本归属问题——当工具开始替用户自动生成内容时，账单和信任边界也在悄悄转移。给开发者的一条建议：如果要入局本地推理，别再做一层通用封装，先选定一块硬件，把它的显存调度和缓存命中率压到极致，这比多支持十种格式更能换来真实用户。",
+  "analysisStatus": "ok",
+  "keywords": [
+    "LLM",
+    "推理",
+    "GPU",
+    "Claude",
+    "Anthropic",
+    "Agent"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-07",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-07T07:35:57.960Z"
+}

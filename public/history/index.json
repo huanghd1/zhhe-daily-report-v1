@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-07",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "LLM",
+      "推理",
+      "GPU",
+      "Claude",
+      "Anthropic",
+      "Agent"
+    ],
+    "head": "今天榜单最鲜明的一个信号是“本地推理引擎”扎堆上榜，而不是模型本身。Strata 一天涨了 1170 stars、总星数已达 54899，主打一个安装包覆盖 Windows、Lin"
+  },
+  {
     "date": "2026-12-06",
     "repos": 5,
     "news": 5,

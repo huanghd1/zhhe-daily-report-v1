@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 06 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-07</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <category>LLM</category><category>推理</category><category>GPU</category><category>Claude</category><category>Anthropic</category><category>Agent</category>
+      <description>今天榜单最鲜明的一个信号是“本地推理引擎”扎堆上榜，而不是模型本身。Strata 一天涨了 1170 stars、总星数已达 54899，主打一个安装包覆盖 Windows、Linux、Mac，且同时支持 Intel、AMD、Nvidia 和 Apple 硬件；omlx 以 24849 stars、日增 306 专攻 Apple Silicon，把连续批处理和 SSD 缓存做进菜单栏工具；basalt 虽然只有 3617 stars，但日增 304，明确面向 NVIDIA Blackwell 优化。三家都在做同一件事——把“跑得动”的最后一公里按硬件平台拆开打磨，而不是追求通用抽象。这说明本地推理的竞争已从模型格式转向硬件适配与调度细节，谁的缓存策略和批处理更贴合某类芯片，谁就能获得关注。AI 侧，HN 上 905 分的“LLM UI smells”和 337 分的“Claude 消耗你自己的 token 准备 bug 报告”放在一起看很有意思：前者在讨论交互层面的坏味道，后者则指向一个成本归属问题——当工具开始替用户自动生成内容时，账单和信任边界也在悄悄转移。给开发者的一条建议：如果要入局本地推理，别再做一层通用封装，先选定一块硬件，把它的显存调度和缓存命中率压到极致，这比多支持十种格式更能换来真实用户。</description>
+    </item>
     <item>
       <title>每日科技简报 2026-12-06</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -162,14 +170,6 @@ AI 侧更值得盯的是 HN 上那篇 895 分的“LLM agent 为母公司而非�
       <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
       <category>Agent</category><category>Claude</category><category>Anthropic</category><category>LLM</category><category>OpenAI</category><category>开源</category>
       <description>今天的信号集中在“审查”二字上，只是分成了两种截然不同的审查。一种是审代码：阿里开源的 open-code-review 已积累 53730 星、今日再涨 763，走的是确定性流水线加 LLM Agent 的混合架构，内置 NPE、线程安全、XSS、SQL 注入等多语言规则，还能精确到行级评论——这不是让模型“自由发挥”，而是先用规则兜住底线，再用模型补语义。另一种是审 AI 自身：Claude Code 团队谈验证机制的那篇在 HN 拿到 261 分，同期 PostHog 那篇“Not Everything Needs an LLM”也拿到 89 分，两者指向同一件事——当智能体开始写代码、做调研，人类的成本已从“生产”转向“验收”。值得单独一提的是 Claude-BugHunter，9305 星、今日新增 1005，把 82 个技能、681 条已披露报告模式整理成漏洞猎取的技能包，本质上是把安全审查的经验沉淀成可复用的检查清单，而非让模型即兴找洞。趋势上，热门项目正从“让 Agent 能干活”转向“让 Agent 的产出可被信任”，规则、清单、审批门成了新的基础设施。给开发者的建议：接入任何代码审查类 Agent 前，先确认它的确定性规则层是否独立于模型输出，模型可以建议，但拦截必须可复现——否则你只是在用另一个概率系统检验概率系统。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-11-17</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Agent</category><category>开源</category><category>Claude</category><category>安全</category>
-      <description>今天的热度更像是在给智能体“配套工具链”，而不再比拼模型本身。univer 单日 +1828、总数 27782，是本日涨幅冠军，它把编辑、计算、协作、文件处理打包成可嵌入 SDK，明确同时服务人和 AI 智能体，“文档即接口”继续被产品化；ag-ui 以 18989 星推出 Agent-User 交互协议，plannotator 12567 星做反馈回传工作区，两者延续了人机中间态的争夺，但落点已从“界面表达”转向“反馈闭环”。更值得盯的是 claude-trading-skills：6317 星、今日 +837，把 Claude Code 的技能机制用于行情分析、技术图表、经济日历和选股，说明垂直场景的“技能包”正成为新的分发形态。HN 上“Who is Hiring”岗位数接近十二年低位（94 分），与 Caltech 教授因全员用 AI 而不再批作业（43 分）、以及那条“AI 工具这么好，为什么 bug 还没清空”（39 分）放在一起，指向同一件事：AI 提高的是产出速度，不是交付确定性，审查与验证反而成了瓶颈。给开发者一句实在话：别急着接新协议，先给自己的技能包和输出补一层可复现的校验用例，否则越快的生成只会把压力堆到下游。</description>
     </item>
   </channel>
 </rss>
