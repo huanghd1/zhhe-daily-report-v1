@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-08</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agent</category><category>Claude</category><category>模型</category><category>开源</category><category>推理</category><category>GPU</category>
+      <description>今天更值得看的是“把 AI 产物固化成可复用结构”这条线索，而非本地推理。RinDig/icm-architect 一天新增 1293 stars、总数来到 9520，做的事很朴素：把任何流程、想法或问题设计成一个以文件夹结构为载体的 agent 工作区，也能把已有目录重构进去。它和 thesysdev/openui（21120 stars，日增 1306）指向同一个工程取舍——生成式 UI 与 agent 架构都开始强调“约定优于自由发挥”，用显式结构约束模型的输出空间，换取可维护和可协作。相比之下 Strata 今日再涨 2852 stars（总数 57137），但昨天的硬件适配叙事已经讲透。AI 侧，纽约市学校关闭 Google 搜索中的 AI 功能（HN 117 分）与 HN 上“AI 技能是否无关紧要”的讨论（371 分）形成对照：机构在收缩默认开启的 AI 入口，个人则在质疑提示词技巧的长期价值。给开发者一条实用建议：与其继续打磨提示词，不如把一次成功的 agent 交互固化成目录约定和文件模板，让团队里任何人都能复现同样的产出。</description>
+    </item>
     <item>
       <title>每日科技简报 2026-12-07</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -162,14 +170,6 @@ AI 侧更值得盯的是 HN 上那篇 895 分的“LLM agent 为母公司而非�
       <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
       <category>Agent</category><category>Claude</category><category>Anthropic</category><category>GPU</category>
       <description>今天的信号是“技能”正在被工程化。mvanhorn/last30days-skill 一天涨 1059 星冲到 70013 总星，把跨 Reddit、X、YouTube、HN 和 Polymarket 的调研打包成一个 agent skill，本质是把“怎么查、怎么综合”这套隐性经验写成可复用的动作模板——热门的不再是模型本身，而是喂给模型的技能包。NVIDIA/SkillEvaluator 恰好补上另一头：3723 星、今日 312，做质量门禁、语义重叠检测和合成评测集，直指技能多了以后互相打架、无法度量的问题。CLI-Anything 以 59745 星、389 涨幅继续推进“让所有软件都对 agent 原生”，和前者串起来就是一条链：把软件变成能调用的动作，把动作封成技能，再给技能做质检。值得留意的反面是 HN 上“AI is killing All About Berlin”拿到 755 分——一个靠内容活着的独立站点被 AI 摘要挤掉流量，技能化提效的另一面是供给侧被抽干。对开发者的建议很具体：别急着往 agent 里堆 skill，先给每个 skill 定义一条可自动判定的验收标准，否则技能越多，行为越难回归。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-11-18</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Agent</category><category>Claude</category><category>Anthropic</category><category>LLM</category><category>OpenAI</category><category>开源</category>
-      <description>今天的信号集中在“审查”二字上，只是分成了两种截然不同的审查。一种是审代码：阿里开源的 open-code-review 已积累 53730 星、今日再涨 763，走的是确定性流水线加 LLM Agent 的混合架构，内置 NPE、线程安全、XSS、SQL 注入等多语言规则，还能精确到行级评论——这不是让模型“自由发挥”，而是先用规则兜住底线，再用模型补语义。另一种是审 AI 自身：Claude Code 团队谈验证机制的那篇在 HN 拿到 261 分，同期 PostHog 那篇“Not Everything Needs an LLM”也拿到 89 分，两者指向同一件事——当智能体开始写代码、做调研，人类的成本已从“生产”转向“验收”。值得单独一提的是 Claude-BugHunter，9305 星、今日新增 1005，把 82 个技能、681 条已披露报告模式整理成漏洞猎取的技能包，本质上是把安全审查的经验沉淀成可复用的检查清单，而非让模型即兴找洞。趋势上，热门项目正从“让 Agent 能干活”转向“让 Agent 的产出可被信任”，规则、清单、审批门成了新的基础设施。给开发者的建议：接入任何代码审查类 Agent 前，先确认它的确定性规则层是否独立于模型输出，模型可以建议，但拦截必须可复现——否则你只是在用另一个概率系统检验概率系统。</description>
     </item>
   </channel>
 </rss>

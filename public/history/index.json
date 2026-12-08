@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Agent",
+      "Claude",
+      "模型",
+      "开源",
+      "推理",
+      "GPU"
+    ],
+    "head": "今天更值得看的是“把 AI 产物固化成可复用结构”这条线索，而非本地推理。RinDig/icm-architect 一天新增 1293 stars、总数来到 9520，做的事很朴素"
+  },
+  {
     "date": "2026-12-07",
     "repos": 5,
     "news": 5,

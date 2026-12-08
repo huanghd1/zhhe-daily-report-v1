@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-08",
+  "githubTrending": [
+    {
+      "name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 9520,
+      "addStars": 1293,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/RinDig/icm-architect",
+      "rankDelta": null
+    },
+    {
+      "name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 57137,
+      "addStars": 2852,
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "url": "https://github.com/Niko1221/Strata",
+      "rankDelta": -1
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": 92180,
+      "addStars": 573,
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "rankDelta": -1
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "stars": 21120,
+      "addStars": 1306,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/thesysdev/openui",
+      "rankDelta": null
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 33271,
+      "addStars": 582,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/Infisical/infisical",
+      "rankDelta": 0
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "source": "news.ycombinator.com",
+      "points": 371
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "source": "thecityreporter.nyc",
+      "points": 117
+    },
+    {
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "source": "ai-circular-economy.com",
+      "points": 55
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "source": "getfrostbyte.dev",
+      "points": 42
+    },
+    {
+      "title": "Is Amazon's writing culture collapsing because of AI?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+      "source": "blog.pragmaticengineer.com",
+      "points": 39
+    }
+  ],
+  "aiAnalysis": "今天更值得看的是“把 AI 产物固化成可复用结构”这条线索，而非本地推理。RinDig/icm-architect 一天新增 1293 stars、总数来到 9520，做的事很朴素：把任何流程、想法或问题设计成一个以文件夹结构为载体的 agent 工作区，也能把已有目录重构进去。它和 thesysdev/openui（21120 stars，日增 1306）指向同一个工程取舍——生成式 UI 与 agent 架构都开始强调“约定优于自由发挥”，用显式结构约束模型的输出空间，换取可维护和可协作。相比之下 Strata 今日再涨 2852 stars（总数 57137），但昨天的硬件适配叙事已经讲透。AI 侧，纽约市学校关闭 Google 搜索中的 AI 功能（HN 117 分）与 HN 上“AI 技能是否无关紧要”的讨论（371 分）形成对照：机构在收缩默认开启的 AI 入口，个人则在质疑提示词技巧的长期价值。给开发者一条实用建议：与其继续打磨提示词，不如把一次成功的 agent 交互固化成目录约定和文件模板，让团队里任何人都能复现同样的产出。",
+  "analysisStatus": "ok",
+  "keywords": [
+    "Agent",
+    "Claude",
+    "模型",
+    "开源",
+    "推理",
+    "GPU"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-08",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-08T10:39:15.825Z"
+}
