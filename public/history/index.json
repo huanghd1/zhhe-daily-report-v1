@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Agent",
+      "LLM",
+      "模型",
+      "Claude",
+      "Anthropic",
+      "DeepSeek"
+    ],
+    "head": "今天的热度更多落在“让 AI 真正跑起来、用起来”的工程化环节上。magnitude 单日新增 1409 stars、总数 13906，思路是把模型切片铺到 GPU、内存和 SSD"
+  },
+  {
     "date": "2026-12-08",
     "repos": 5,
     "news": 5,

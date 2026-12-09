@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-09",
+  "githubTrending": [
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "stars": 62524,
+      "addStars": 398,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "rankDelta": null
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 13906,
+      "addStars": 1409,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "rankDelta": null
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 9464,
+      "addStars": 714,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rankDelta": null
+    },
+    {
+      "name": "unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 82665,
+      "addStars": 465,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/unslothai/unsloth",
+      "rankDelta": null
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 66916,
+      "addStars": 1563,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/hindsightai/hindsight",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "lesswrong.com",
+      "points": 893
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "source": "ibtimes.co.uk",
+      "points": 565
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "openrouter.ai",
+      "points": 475
+    },
+    {
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "blog.klabbet.com",
+      "points": 381
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "source": "web.eecs.umich.edu",
+      "points": 357
+    }
+  ],
+  "aiAnalysis": "今天的热度更多落在“让 AI 真正跑起来、用起来”的工程化环节上。magnitude 单日新增 1409 stars、总数 13906，思路是把模型切片铺到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑，直接绕开显存门槛；unsloth 已有 82665 stars，日增 465，则把本地运行和训练 LLM、扩散模型的入口做成 UI，并明确支持 GGUF、MLX 等格式。两者共同说明，本地推理已从“能不能跑”进入“怎么跑得稳、跑得省”的阶段。另一边，hindsight 单日涨 1563 stars、总数 66916，主打会学习的 agent 记忆，配合 chrome-devtools-mcp 的 62524 stars，说明 agent 的能力竞争正从模型本身转向记忆、调试这些可观测的基础设施。AI 侧，Knuth 谈 Claude 与编程艺术的讲座拿到 HN 893 分，热度高于“State of AI, 2026”的 475 分，社区对“人如何驾驭工具”的兴趣不亚于榜单本身。给开发者的建议是：在本地部署或 agent 项目里，优先把显存与内存的分层调度、以及记忆的读写边界设计成可替换模块，别让硬件假设和上下文长度写死在业务代码里。",
+  "analysisStatus": "ok",
+  "keywords": [
+    "Agent",
+    "LLM",
+    "模型",
+    "Claude",
+    "Anthropic",
+    "DeepSeek"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-09",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-09T10:52:02.871Z"
+}

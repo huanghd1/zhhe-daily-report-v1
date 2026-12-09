@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-09</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agent</category><category>LLM</category><category>模型</category><category>Claude</category><category>Anthropic</category><category>DeepSeek</category>
+      <description>今天的热度更多落在“让 AI 真正跑起来、用起来”的工程化环节上。magnitude 单日新增 1409 stars、总数 13906，思路是把模型切片铺到 GPU、内存和 SSD 上，让普通 Mac 和 PC 也能跑，直接绕开显存门槛；unsloth 已有 82665 stars，日增 465，则把本地运行和训练 LLM、扩散模型的入口做成 UI，并明确支持 GGUF、MLX 等格式。两者共同说明，本地推理已从“能不能跑”进入“怎么跑得稳、跑得省”的阶段。另一边，hindsight 单日涨 1563 stars、总数 66916，主打会学习的 agent 记忆，配合 chrome-devtools-mcp 的 62524 stars，说明 agent 的能力竞争正从模型本身转向记忆、调试这些可观测的基础设施。AI 侧，Knuth 谈 Claude 与编程艺术的讲座拿到 HN 893 分，热度高于“State of AI, 2026”的 475 分，社区对“人如何驾驭工具”的兴趣不亚于榜单本身。给开发者的建议是：在本地部署或 agent 项目里，优先把显存与内存的分层调度、以及记忆的读写边界设计成可替换模块，别让硬件假设和上下文长度写死在业务代码里。</description>
+    </item>
     <item>
       <title>每日科技简报 2026-12-08</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -162,14 +170,6 @@ AI 侧更值得盯的是 HN 上那篇 895 分的“LLM agent 为母公司而非�
       <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
       <category>Claude</category><category>Agent</category><category>模型</category><category>LLM</category><category>安全</category>
       <description>今天最值得注意的转向是：热门项目不再谈“智能体有多大本事”，而是谈“它该被约束到什么程度”。Claude-BugHunter 一日新增 1349 星、总量 12530，把 82 个技能、15 个斜杠命令和 681 条已披露报告模式塞进一个 red-team 技能包，颗粒度细到 24 类漏洞。这与昨天单纯“封装技能”不同，重点在于给高危动作配上明确的清单与授权边界，技能包本身成了流程规范。另一端，obra/superpowers 以 322083 总星、今日 2028 的涨幅稳居榜首，定位是“能用的技能框架和开发方法论”，说明社区愿意为之付费的是可复用的工作协议，而非炫技。更耐人寻味的是 HN 上那篇《Fuck Your AI Safeguards》拿到 471 分，它与底特律高中生因 AI 把多力多滋袋子误判成枪而起诉的事件（114 分）形成呼应：一边是开发者嫌防护碍事，一边是防护失效造成真实伤害。同一天 Claude 宣称解决两个黑洞物理开放问题（367 分），能力上限越高，治理落差就越刺眼。给开发者一条实用建议：设计技能包时，先写拒绝条件与人工确认点，再写执行步骤；能留下审计痕迹的技能，才敢放进生产流程。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-11-19</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Agent</category><category>Claude</category><category>Anthropic</category><category>GPU</category>
-      <description>今天的信号是“技能”正在被工程化。mvanhorn/last30days-skill 一天涨 1059 星冲到 70013 总星，把跨 Reddit、X、YouTube、HN 和 Polymarket 的调研打包成一个 agent skill，本质是把“怎么查、怎么综合”这套隐性经验写成可复用的动作模板——热门的不再是模型本身，而是喂给模型的技能包。NVIDIA/SkillEvaluator 恰好补上另一头：3723 星、今日 312，做质量门禁、语义重叠检测和合成评测集，直指技能多了以后互相打架、无法度量的问题。CLI-Anything 以 59745 星、389 涨幅继续推进“让所有软件都对 agent 原生”，和前者串起来就是一条链：把软件变成能调用的动作，把动作封成技能，再给技能做质检。值得留意的反面是 HN 上“AI is killing All About Berlin”拿到 755 分——一个靠内容活着的独立站点被 AI 摘要挤掉流量，技能化提效的另一面是供给侧被抽干。对开发者的建议很具体：别急着往 agent 里堆 skill，先给每个 skill 定义一条可自动判定的验收标准，否则技能越多，行为越难回归。</description>
     </item>
   </channel>
 </rss>
