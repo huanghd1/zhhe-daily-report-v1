@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Agent",
+      "开源",
+      "Claude",
+      "模型",
+      "Anthropic",
+      "DeepSeek"
+    ],
+    "head": ""
+  },
+  {
     "date": "2026-12-10",
     "repos": 5,
     "news": 5,
