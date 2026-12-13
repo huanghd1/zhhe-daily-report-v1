@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-13",
+  "githubTrending": [
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 38450,
+      "addStars": 1067,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/mksglu/context-mode",
+      "rankDelta": 0
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 211270,
+      "addStars": 1323,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "rankDelta": null
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 86655,
+      "addStars": 835,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "rankDelta": 2
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 10741,
+      "addStars": 1651,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rankDelta": null
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 93825,
+      "addStars": 606,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/koala73/worldmonitor",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "source": "the-express.com",
+      "points": 69
+    },
+    {
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "source": "claude.com",
+      "points": 64
+    },
+    {
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "source": "100toolkit.com",
+      "points": 55
+    },
+    {
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+      "source": "twitter.com",
+      "points": 30
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "bleepingcomputer.com",
+      "points": 25
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Agent",
+    "Claude",
+    "安全",
+    "Anthropic",
+    "MCP",
+    "开源"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-13",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-13T12:57:41.790Z"
+}

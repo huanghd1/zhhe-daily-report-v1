@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "githubTrending": [
     {
       "name": "mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "stars": 37489,
-      "addStars": 1273,
+      "stars": 38450,
+      "addStars": 1067,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "url": "https://github.com/mksglu/context-mode",
       "rankDelta": 0
     },
     {
-      "name": "zed-industries/gpui",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "stars": 5751,
-      "addStars": 648,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "url": "https://github.com/zed-industries/gpui",
-      "rankDelta": null
-    },
-    {
-      "name": "langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "stars": 23609,
-      "addStars": 926,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/langbot-app/LangBot",
-      "rankDelta": 0
-    },
-    {
-      "name": "BaaRai/ARTEX",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "stars": 38668,
-      "addStars": 1501,
-      "language": "Go",
-      "languageColor": "#00add8",
-      "url": "https://github.com/BaaRai/ARTEX",
+      "name": "DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 211270,
+      "addStars": 1323,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/DietrichGebert/ponytail",
       "rankDelta": null
     },
     {
       "name": "cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": 85921,
-      "addStars": 1418,
+      "stars": 86655,
+      "addStars": 835,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "url": "https://github.com/cloudflare/security-audit-skill",
-      "rankDelta": -3
+      "rankDelta": 2
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 10741,
+      "addStars": 1651,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rankDelta": null
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 93825,
+      "addStars": 606,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/koala73/worldmonitor",
+      "rankDelta": null
     }
   ],
   "aiNews": [
     {
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "source": "the-express.com",
+      "points": 69
+    },
+    {
+      "title": "Claude Ultra Plan now only 10x Pro",
+      "url": "https://claude.com/pricing",
+      "source": "claude.com",
+      "points": 64
+    },
+    {
+      "title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "source": "100toolkit.com",
+      "points": 55
+    },
+    {
+      "title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+      "url": "https://twitter.com/kjaved_/status/2131425163702874339",
       "source": "twitter.com",
-      "points": 475
+      "points": 30
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "artificialanalysis.ai",
-      "points": 457
-    },
-    {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "source": "danshapiro.com",
-      "points": 357
-    },
-    {
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "source": "news.ycombinator.com",
-      "points": 269
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "source": "arxiv.org",
-      "points": 214
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "bleepingcomputer.com",
+      "points": 25
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
-    "Claude",
     "Agent",
-    "OpenAI",
-    "DeepSeek",
-    "LLM",
-    "模型"
+    "Claude",
+    "安全",
+    "Anthropic",
+    "MCP",
+    "开源"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-12",
+  "githubDataDate": "2026-12-13",
   "addStarsSince": null,
-  "generatedAt": "2026-12-12T14:29:27.458Z"
+  "generatedAt": "2026-12-13T12:57:41.790Z"
 }
