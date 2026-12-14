@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-14",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Claude",
+      "Agent",
+      "开源",
+      "OpenAI",
+      "Rust"
+    ],
+    "head": ""
+  },
+  {
     "date": "2026-12-13",
     "repos": 5,
     "news": 5,

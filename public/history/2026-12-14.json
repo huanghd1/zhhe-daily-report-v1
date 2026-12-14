@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-14",
+  "githubTrending": [
+    {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 102846,
+      "addStars": 2731,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "rankDelta": null
+    },
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 39941,
+      "addStars": 1524,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/mksglu/context-mode",
+      "rankDelta": -1
+    },
+    {
+      "name": "abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars": 4656,
+      "addStars": 773,
+      "language": "Go",
+      "languageColor": "#00add8",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "rankDelta": null
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars": 12334,
+      "addStars": 131,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/horizon-rust/horizon",
+      "rankDelta": null
+    },
+    {
+      "name": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "stars": 29673,
+      "addStars": 99,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/openai/skills",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "source": "kidscreen.com",
+      "points": 529
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "sid.ai",
+      "points": 420
+    },
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "air.security",
+      "points": 103
+    },
+    {
+      "title": "Kaiser nurses set to strike over AI",
+      "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+      "source": "fox40.com",
+      "points": 49
+    },
+    {
+      "title": "Ask HN: Has anyone written a complex software system with Claude?",
+      "url": "https://news.ycombinator.com/item?id=50876719",
+      "source": "news.ycombinator.com",
+      "points": 45
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Claude",
+    "Agent",
+    "开源",
+    "OpenAI",
+    "Rust"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-14",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-14T13:36:20.815Z"
+}
