@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Agent",
+      "Claude",
+      "Anthropic",
+      "OpenAI",
+      "LLM",
+      "MCP"
+    ],
+    "head": ""
+  },
+  {
     "date": "2026-12-14",
     "repos": 5,
     "news": 5,

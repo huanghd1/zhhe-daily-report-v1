@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-16",
+  "githubTrending": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 15546,
+      "addStars": 1689,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rankDelta": null
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 106388,
+      "addStars": 3188,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "rankDelta": -1
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "stars": 272884,
+      "addStars": 671,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "rankDelta": null
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars": 13800,
+      "addStars": 1215,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/horizon-rust/horizon",
+      "rankDelta": 0
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 17200,
+      "addStars": 2655,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "go.dev",
+      "points": 144
+    },
+    {
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source": "math.mit.edu",
+      "points": 143
+    },
+    {
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "source": "nu-mcp.nubank.com.br",
+      "points": 117
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "jo3-l.dev",
+      "points": 82
+    },
+    {
+      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+      "source": "gadgetreview.com",
+      "points": 41
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Agent",
+    "Claude",
+    "Anthropic",
+    "OpenAI",
+    "LLM",
+    "MCP"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-16",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-15T19:16:25.457Z"
+}
