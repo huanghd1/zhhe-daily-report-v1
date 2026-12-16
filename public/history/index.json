@@ -4,12 +4,12 @@
     "repos": 5,
     "news": 5,
     "keywords": [
-      "Agent",
       "Claude",
-      "Anthropic",
       "OpenAI",
+      "Agent",
       "LLM",
-      "MCP"
+      "Anthropic",
+      "开源"
     ],
     "head": ""
   },

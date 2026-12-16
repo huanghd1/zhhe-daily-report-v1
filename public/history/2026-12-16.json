@@ -2,53 +2,53 @@
   "date": "2026-12-16",
   "githubTrending": [
     {
-      "name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 15546,
-      "addStars": 1689,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/BitterSecurity/Decepticon",
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": 9474,
+      "addStars": 621,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/openai/plugins",
+      "rankDelta": null
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "stars": 2222,
+      "addStars": 830,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
       "rankDelta": null
     },
     {
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 106388,
-      "addStars": 3188,
+      "stars": 107767,
+      "addStars": 2126,
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "url": "https://github.com/heygen-com/hyperframes",
       "rankDelta": -1
     },
     {
-      "name": "NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "stars": 272884,
-      "addStars": 671,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/NousResearch/hermes-agent",
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 70652,
+      "addStars": 160,
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "rankDelta": null
     },
     {
-      "name": "horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "stars": 13800,
-      "addStars": 1215,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "url": "https://github.com/horizon-rust/horizon",
-      "rankDelta": 0
-    },
-    {
-      "name": "twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "stars": 17200,
-      "addStars": 2655,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 348952,
+      "addStars": 1313,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/mattpocock/skills",
       "rankDelta": null
     }
   ],
@@ -57,45 +57,45 @@
       "title": "Go Contributions in the LLM Era",
       "url": "https://go.dev/blog/llm-era",
       "source": "go.dev",
-      "points": 144
+      "points": 449
     },
     {
-      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "source": "math.mit.edu",
-      "points": 143
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "thepricer.org",
+      "points": 270
     },
     {
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "source": "nu-mcp.nubank.com.br",
-      "points": 117
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "krebsonsecurity.com",
+      "points": 251
     },
     {
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "source": "jo3-l.dev",
-      "points": 82
+      "points": 227
     },
     {
-      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
-      "source": "gadgetreview.com",
-      "points": 41
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "blog.voyageai.com",
+      "points": 143
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
-    "Agent",
     "Claude",
-    "Anthropic",
     "OpenAI",
+    "Agent",
     "LLM",
-    "MCP"
+    "Anthropic",
+    "开源"
   ],
   "githubSource": "trending",
   "githubDataDate": "2026-12-16",
   "addStarsSince": null,
-  "generatedAt": "2026-12-15T19:16:25.457Z"
+  "generatedAt": "2026-12-16T11:34:45.091Z"
 }
