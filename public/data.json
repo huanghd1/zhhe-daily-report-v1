@@ -1,101 +1,99 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "githubTrending": [
     {
       "name": "openai/plugins",
       "description": "OpenAI Plugins",
-      "stars": 9474,
-      "addStars": 621,
+      "stars": 10361,
+      "addStars": 620,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "url": "https://github.com/openai/plugins",
-      "rankDelta": null
+      "rankDelta": 0
     },
     {
       "name": "danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
-      "stars": 2222,
-      "addStars": 830,
+      "stars": 2707,
+      "addStars": 825,
       "language": "Rust",
       "languageColor": "#dea584",
       "url": "https://github.com/danieldaeschle/rusty-teams",
-      "rankDelta": null
+      "rankDelta": 0
     },
     {
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 107767,
-      "addStars": 2126,
+      "stars": 108917,
+      "addStars": 2118,
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "url": "https://github.com/heygen-com/hyperframes",
-      "rankDelta": -1
+      "rankDelta": 0
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 70652,
-      "addStars": 160,
+      "stars": 71566,
+      "addStars": 753,
       "language": "HTML",
       "languageColor": "#e34c26",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "rankDelta": null
+      "rankDelta": 0
     },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 348952,
+      "stars": 349892,
       "addStars": 1313,
       "language": "Shell",
       "languageColor": "#89e051",
       "url": "https://github.com/mattpocock/skills",
-      "rankDelta": null
+      "rankDelta": 0
     }
   ],
   "aiNews": [
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "go.dev",
-      "points": 449
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "news.ycombinator.com",
+      "points": 1280
     },
     {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "source": "thepricer.org",
-      "points": 270
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "reuters.com",
+      "points": 580
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "krebsonsecurity.com",
-      "points": 251
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "source": "radaibench.org",
+      "points": 564
     },
     {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "source": "jo3-l.dev",
-      "points": 227
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "allstate.com",
+      "points": 468
     },
     {
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "source": "blog.voyageai.com",
-      "points": 143
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "fast.ai",
+      "points": 432
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
     "Claude",
-    "OpenAI",
     "Agent",
-    "LLM",
-    "Anthropic",
+    "OpenAI",
     "开源"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-16",
+  "githubDataDate": "2026-12-17",
   "addStarsSince": null,
-  "generatedAt": "2026-12-16T11:34:45.091Z"
+  "generatedAt": "2026-12-17T05:29:09.189Z"
 }
