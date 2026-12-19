@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-19",
+  "githubTrending": [
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 352200,
+      "addStars": 1243,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/mattpocock/skills",
+      "rankDelta": 1
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 4202,
+      "addStars": 677,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rankDelta": null
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": 12069,
+      "addStars": 1136,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/openai/plugins",
+      "rankDelta": -2
+    },
+    {
+      "name": "php/php-src",
+      "description": "The PHP Interpreter",
+      "stars": 42001,
+      "addStars": 24,
+      "language": "C",
+      "languageColor": "#555555",
+      "url": "https://github.com/php/php-src",
+      "rankDelta": null
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 6646,
+      "addStars": 718,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "rankDelta": -1
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "github.com",
+      "points": 607
+    },
+    {
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hamel.dev",
+      "points": 509
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "modulovalue.com",
+      "points": 375
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "anthropic.com",
+      "points": 164
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "news.ycombinator.com",
+      "points": 157
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Agent",
+    "Anthropic",
+    "OpenAI",
+    "模型"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-19",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-19T04:46:25.441Z"
+}

@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "githubTrending": [
-    {
-      "name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "stars": 11454,
-      "addStars": 1248,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "url": "https://github.com/openai/plugins",
-      "rankDelta": 0
-    },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 351086,
-      "addStars": 1347,
+      "stars": 352200,
+      "addStars": 1243,
       "language": "Shell",
       "languageColor": "#89e051",
       "url": "https://github.com/mattpocock/skills",
-      "rankDelta": 3
+      "rankDelta": 1
     },
     {
-      "name": "shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 72734,
-      "addStars": 1265,
-      "language": "HTML",
-      "languageColor": "#e34c26",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "rankDelta": 1
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 4202,
+      "addStars": 677,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rankDelta": null
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "stars": 12069,
+      "addStars": 1136,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/openai/plugins",
+      "rankDelta": -2
+    },
+    {
+      "name": "php/php-src",
+      "description": "The PHP Interpreter",
+      "stars": 42001,
+      "addStars": 24,
+      "language": "C",
+      "languageColor": "#555555",
+      "url": "https://github.com/php/php-src",
+      "rankDelta": null
     },
     {
       "name": "google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 6116,
-      "addStars": 265,
+      "stars": 6646,
+      "addStars": 718,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/google-gemini/gemini-skills",
-      "rankDelta": null
-    },
-    {
-      "name": "danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "stars": 3102,
-      "addStars": 670,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "rankDelta": -3
+      "rankDelta": -1
     }
   ],
   "aiNews": [
     {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source": "github.com",
+      "points": 607
+    },
+    {
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "hamel.dev",
+      "points": 509
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source": "modulovalue.com",
+      "points": 375
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "source": "anthropic.com",
-      "points": 539
+      "points": 164
     },
     {
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "source": "coryalthoff.com",
-      "points": 130
-    },
-    {
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "source": "economist.com",
-      "points": 120
-    },
-    {
-      "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
-      "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
-      "source": "wsj.com",
-      "points": 41
-    },
-    {
-      "title": "Claude started blocking family history DNA research",
-      "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
-      "source": "reddit.com",
-      "points": 32
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "source": "news.ycombinator.com",
+      "points": 157
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
-    "Claude",
     "Agent",
+    "Anthropic",
     "OpenAI",
     "模型"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-18",
+  "githubDataDate": "2026-12-19",
   "addStarsSince": null,
-  "generatedAt": "2026-12-18T04:54:24.914Z"
+  "generatedAt": "2026-12-19T04:46:25.441Z"
 }
