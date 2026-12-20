@@ -1,99 +1,101 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "githubTrending": [
     {
-      "name": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 352200,
-      "addStars": 1243,
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "url": "https://github.com/mattpocock/skills",
-      "rankDelta": 1
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 3113,
+      "addStars": 351,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/google/GNM",
+      "rankDelta": null
     },
     {
       "name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 4202,
-      "addStars": 677,
+      "stars": 5514,
+      "addStars": 1319,
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "rankDelta": null
+      "rankDelta": 0
     },
     {
-      "name": "openai/plugins",
-      "description": "OpenAI Plugins",
-      "stars": 12069,
-      "addStars": 1136,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "url": "https://github.com/openai/plugins",
-      "rankDelta": -2
-    },
-    {
-      "name": "php/php-src",
-      "description": "The PHP Interpreter",
-      "stars": 42001,
-      "addStars": 24,
-      "language": "C",
-      "languageColor": "#555555",
-      "url": "https://github.com/php/php-src",
-      "rankDelta": null
-    },
-    {
-      "name": "google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "stars": 6646,
-      "addStars": 718,
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 52245,
+      "addStars": 91,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "rankDelta": -1
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rankDelta": null
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": 509,
+      "addStars": 21,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "rankDelta": null
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 353181,
+      "addStars": 1170,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/mattpocock/skills",
+      "rankDelta": -4
     }
   ],
   "aiNews": [
     {
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "twitter.com",
+      "points": 2175
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
       "source": "github.com",
-      "points": 607
+      "points": 1768
     },
     {
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "source": "hamel.dev",
-      "points": 509
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "lukasschwab.me",
+      "points": 567
     },
     {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "source": "modulovalue.com",
-      "points": 375
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "npr.org",
+      "points": 326
     },
     {
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "anthropic.com",
-      "points": 164
-    },
-    {
-      "title": "Ask HN: What is the point of LICENCE in the AI age?",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "source": "news.ycombinator.com",
-      "points": 157
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "source": "dumpclaude.com",
+      "points": 240
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
+    "Claude",
     "Agent",
     "Anthropic",
+    "MCP",
     "OpenAI",
     "模型"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-19",
+  "githubDataDate": "2026-12-20",
   "addStarsSince": null,
-  "generatedAt": "2026-12-19T04:46:25.441Z"
+  "generatedAt": "2026-12-20T04:36:37.861Z"
 }
