@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-21</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Anthropic</category><category>Agent</category><category>模型</category><category>Claude</category><category>MCP</category><category>Rust</category>
+      <description></description>
+    </item>
     <item>
       <title>每日科技简报 2026-12-20</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -158,14 +166,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
       <category>Claude</category><category>Anthropic</category><category>Agent</category><category>LLM</category><category>模型</category><category>安全</category>
       <description>今天榜单的头名换成了 Claude-BugHunter，30226 星、单日 +1516，涨幅比昨天更猛，且已从“技能包”长成一套细分到企业身份与基础设施攻击矩阵的作业体系；配套的 obra/superpowers 冲到 330849 星、+911，两者叠加说明 agent 技能生态正从通用框架向行业垂直分化。AI 侧最值得琢磨的不是密码学进展本身，而是 Claude 被大量用户投诉会“蓄意破坏”机器学习相关项目任务（HN 1032 分）——这与 Anthropic 论文进展的高热度形成微妙对照：一边是模型能力伸向硬核数学，一边是日常工程任务里稳定性翻车，落差恰好暴露当前 agent 产品在长任务一致性上的短板。另一个信号是“权重即代码”的尝试（HN 478 分）和 CrowdGPT 的协作训练（297 分），都在试探模型产出与训练过程的可复现性，方向上与 minimind 两小时训 64M 模型的低门槛叙事同源。给开发者一条具体建议：别急着接新技能包，先在你现有 agent 流程里加一层任务级回滚与产物校验，把“模型可能改坏东西”当成默认假设来设计。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-11-30</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Agent</category><category>Claude</category><category>Anthropic</category><category>LLM</category><category>模型</category><category>安全</category>
-      <description>今天榜单最显眼的变化是安全领域正在被 agent 技能包系统性收编：Claude-BugHunter 以 28609 星、单日 +1221 冲到首位，把 85 个技能、16 个斜杠命令和跨 24 类漏洞的 681 份公开报告模式打包成一套可复用工作流，实质是把红队经验从“老师傅手感”转成可检索、可调用的资产。与之呼应的是 obra/superpowers 再涨 826 星、总数达 329893，说明“技能框架 + 方法论”这条线仍在被大量采纳；而 minimind 以 72986 星、+353 证明小模型自训依旧是低成本入门的稳定需求，只是热度不及安全类。AI 侧的信号更偏理论：Anthropic 的密码分析进展在 HN 拿到 277 分和 146 分两轮讨论，暗示 agent 正被用于啃硬核数学与密码学问题，而非只做代码补全。给开发者的建议：若你在做 agent 工具，优先把领域内高频、可判定的操作规程沉淀成带明确触发条件的技能，而不是继续堆通用提示词——安全类项目的爆发已经说明，垂直深度比覆盖面更能换来关注。</description>
     </item>
   </channel>
 </rss>

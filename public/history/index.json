@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Anthropic",
+      "Agent",
+      "模型",
+      "Claude",
+      "MCP",
+      "Rust"
+    ],
+    "head": ""
+  },
+  {
     "date": "2026-12-20",
     "repos": 5,
     "news": 5,

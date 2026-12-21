@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "githubTrending": [
     {
       "name": "google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 3113,
-      "addStars": 351,
+      "stars": 4637,
+      "addStars": 1240,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/google/GNM",
-      "rankDelta": null
-    },
-    {
-      "name": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 5514,
-      "addStars": 1319,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/Leonxlnx/cinetic",
       "rankDelta": 0
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 52245,
-      "addStars": 91,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "rankDelta": null
     },
     {
       "name": "HiveForensics-AI/knolo-core",
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "stars": 509,
-      "addStars": 21,
+      "stars": 918,
+      "addStars": 327,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "rankDelta": 2
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 7273,
+      "addStars": 1369,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rankDelta": -1
+    },
+    {
+      "name": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "stars": 23469,
+      "addStars": 57,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
       "rankDelta": null
     },
     {
-      "name": "mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 353181,
-      "addStars": 1170,
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "url": "https://github.com/mattpocock/skills",
-      "rankDelta": -4
+      "name": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 23159,
+      "addStars": 180,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/1jehuang/jcode",
+      "rankDelta": null
     }
   ],
   "aiNews": [
     {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "twitter.com",
-      "points": 2175
-    },
-    {
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "url": "https://github.com/the-shop/mitnc",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "github.com",
-      "points": 1768
+      "points": 1474
     },
     {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "lukasschwab.me",
-      "points": 567
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source": "verne.sh",
+      "points": 722
     },
     {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "npr.org",
-      "points": 326
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source": "danclark.org",
+      "points": 360
     },
     {
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "source": "dumpclaude.com",
-      "points": 240
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source": "twitter.com",
+      "points": 333
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source": "cnbc.com",
+      "points": 249
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
-    "Claude",
-    "Agent",
     "Anthropic",
+    "Agent",
+    "模型",
+    "Claude",
     "MCP",
-    "OpenAI",
-    "模型"
+    "Rust"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-20",
+  "githubDataDate": "2026-12-21",
   "addStarsSince": null,
-  "generatedAt": "2026-12-20T04:36:37.861Z"
+  "generatedAt": "2026-12-21T05:01:25.833Z"
 }
