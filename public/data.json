@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "githubTrending": [
     {
-      "name": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 4637,
-      "addStars": 1240,
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 53679,
+      "addStars": 753,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/google/GNM",
-      "rankDelta": 0
-    },
-    {
-      "name": "HiveForensics-AI/knolo-core",
-      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "stars": 918,
-      "addStars": 327,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "rankDelta": 2
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rankDelta": null
     },
     {
       "name": "Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 7273,
-      "addStars": 1369,
+      "stars": 9350,
+      "addStars": 1926,
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "url": "https://github.com/Leonxlnx/cinetic",
-      "rankDelta": -1
+      "rankDelta": 1
     },
     {
-      "name": "ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "stars": 23469,
-      "addStars": 57,
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 7190,
+      "addStars": 1839,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/google/GNM",
+      "rankDelta": -2
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": 4340,
+      "addStars": 1134,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "url": "https://github.com/openhackai/OpenHack",
       "rankDelta": null
     },
     {
-      "name": "1jehuang/jcode",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "stars": 23159,
-      "addStars": 180,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "url": "https://github.com/1jehuang/jcode",
+      "name": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 133544,
+      "addStars": 1640,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/debpalash/VoiceStudio",
       "rankDelta": null
     }
   ],
   "aiNews": [
     {
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/LEXUGE/robotic",
-      "source": "github.com",
-      "points": 1474
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "simmsreeve.com",
+      "points": 878
     },
     {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "source": "verne.sh",
-      "points": 722
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "commontraces.org",
+      "points": 621
     },
     {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "source": "danclark.org",
-      "points": 360
+      "title": "Claude sabotaged latest Strata release?",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "source": "nitter.ip6arpa.uk",
+      "points": 401
     },
     {
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "source": "twitter.com",
-      "points": 333
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "mutable.cc",
+      "points": 366
     },
     {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "source": "cnbc.com",
-      "points": 249
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "simonwillison.net",
+      "points": 285
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
+    "Claude",
     "Anthropic",
     "Agent",
-    "模型",
-    "Claude",
-    "MCP",
-    "Rust"
+    "开源",
+    "DeepSeek",
+    "LLM"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-21",
+  "githubDataDate": "2026-12-22",
   "addStarsSince": null,
-  "generatedAt": "2026-12-21T05:01:25.833Z"
+  "generatedAt": "2026-12-22T06:20:40.902Z"
 }

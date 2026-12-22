@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-22",
+  "githubTrending": [
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 53679,
+      "addStars": 753,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rankDelta": null
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 9350,
+      "addStars": 1926,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "rankDelta": 1
+    },
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 7190,
+      "addStars": 1839,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/google/GNM",
+      "rankDelta": -2
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": 4340,
+      "addStars": 1134,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/openhackai/OpenHack",
+      "rankDelta": null
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 133544,
+      "addStars": 1640,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "source": "simmsreeve.com",
+      "points": 878
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "commontraces.org",
+      "points": 621
+    },
+    {
+      "title": "Claude sabotaged latest Strata release?",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "source": "nitter.ip6arpa.uk",
+      "points": 401
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "mutable.cc",
+      "points": 366
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "simonwillison.net",
+      "points": 285
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Claude",
+    "Anthropic",
+    "Agent",
+    "开源",
+    "DeepSeek",
+    "LLM"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-22",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-22T06:20:40.902Z"
+}
