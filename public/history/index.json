@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-23",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Claude",
+      "Agent",
+      "DeepSeek",
+      "模型",
+      "MCP",
+      "推理"
+    ],
+    "head": ""
+  },
+  {
     "date": "2026-12-22",
     "repos": 5,
     "news": 5,

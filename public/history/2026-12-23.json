@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-23",
+  "githubTrending": [
+    {
+      "name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 9362,
+      "addStars": 2518,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "rankDelta": null
+    },
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 8422,
+      "addStars": 2312,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/google/GNM",
+      "rankDelta": 1
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": 12244,
+      "addStars": 568,
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "rankDelta": null
+    },
+    {
+      "name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26815,
+      "addStars": 117,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/google/skills",
+      "rankDelta": null
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 54307,
+      "addStars": 828,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rankDelta": -4
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "comentr.com",
+      "points": 1699
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "mistral.ai",
+      "points": 1410
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "news.ycombinator.com",
+      "points": 1306
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "claude.com",
+      "points": 641
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "source": "humanparadox.org",
+      "points": 429
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Claude",
+    "Agent",
+    "DeepSeek",
+    "模型",
+    "MCP",
+    "推理"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-23",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-23T05:40:38.449Z"
+}

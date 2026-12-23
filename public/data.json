@@ -1,101 +1,101 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "githubTrending": [
     {
-      "name": "sickn33/agentic-awesome-skills",
-      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 53679,
-      "addStars": 753,
+      "name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 9362,
+      "addStars": 2518,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "url": "https://github.com/NVIDIA/NOCA",
       "rankDelta": null
-    },
-    {
-      "name": "Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 9350,
-      "addStars": 1926,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "rankDelta": 1
     },
     {
       "name": "google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 7190,
-      "addStars": 1839,
+      "stars": 8422,
+      "addStars": 2312,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/google/GNM",
-      "rankDelta": -2
+      "rankDelta": 1
     },
     {
-      "name": "openhackai/OpenHack",
-      "description": "The #1 Open Source Pentest Harness",
-      "stars": 4340,
-      "addStars": 1134,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/openhackai/OpenHack",
+      "name": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": 12244,
+      "addStars": 568,
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "url": "https://github.com/deepseek-ai/3FS",
       "rankDelta": null
     },
     {
-      "name": "debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars": 133544,
-      "addStars": 1640,
+      "name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26815,
+      "addStars": 117,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/debpalash/VoiceStudio",
+      "url": "https://github.com/google/skills",
       "rankDelta": null
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 54307,
+      "addStars": 828,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rankDelta": -4
     }
   ],
   "aiNews": [
     {
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "source": "simmsreeve.com",
-      "points": 878
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "comentr.com",
+      "points": 1699
     },
     {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "source": "commontraces.org",
-      "points": 621
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "mistral.ai",
+      "points": 1410
     },
     {
-      "title": "Claude sabotaged latest Strata release?",
-      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "source": "nitter.ip6arpa.uk",
-      "points": 401
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "news.ycombinator.com",
+      "points": 1306
     },
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "mutable.cc",
-      "points": 366
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "source": "claude.com",
+      "points": 641
     },
     {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "simonwillison.net",
-      "points": 285
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "source": "humanparadox.org",
+      "points": 429
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
     "Claude",
-    "Anthropic",
     "Agent",
-    "开源",
     "DeepSeek",
-    "LLM"
+    "模型",
+    "MCP",
+    "推理"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-22",
+  "githubDataDate": "2026-12-23",
   "addStarsSince": null,
-  "generatedAt": "2026-12-22T06:20:40.902Z"
+  "generatedAt": "2026-12-23T05:40:38.449Z"
 }
