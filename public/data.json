@@ -1,87 +1,87 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "githubTrending": [
     {
-      "name": "NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "stars": 9362,
-      "addStars": 2518,
+      "name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "stars": 29695,
+      "addStars": 14,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/NVIDIA/NOCA",
+      "url": "https://github.com/mlflow/mlflow",
       "rankDelta": null
     },
     {
-      "name": "google/GNM",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 8422,
-      "addStars": 2312,
+      "name": "pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "stars": 30269,
+      "addStars": 34,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/google/GNM",
-      "rankDelta": 1
-    },
-    {
-      "name": "deepseek-ai/3FS",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "stars": 12244,
-      "addStars": 568,
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "url": "https://github.com/deepseek-ai/3FS",
+      "url": "https://github.com/pydantic/pydantic",
       "rankDelta": null
     },
     {
-      "name": "google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26815,
-      "addStars": 117,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/google/skills",
+      "name": "apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "stars": 34488,
+      "addStars": 17,
+      "language": "Java",
+      "languageColor": "#b07219",
+      "url": "https://github.com/apache/kafka",
       "rankDelta": null
     },
     {
-      "name": "sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 54307,
-      "addStars": 828,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "rankDelta": -4
+      "name": "solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "stars": 37229,
+      "addStars": 1,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/solidjs/solid",
+      "rankDelta": null
+    },
+    {
+      "name": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "stars": 90272,
+      "addStars": 24,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/sveltejs/svelte",
+      "rankDelta": null
     }
   ],
   "aiNews": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "comentr.com",
-      "points": 1699
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "source": "mistral.ai",
-      "points": 1410
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
       "source": "news.ycombinator.com",
-      "points": 1306
+      "points": 1594
     },
     {
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "source": "claude.com",
-      "points": 641
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "notebookcheck.net",
+      "points": 573
     },
     {
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "source": "humanparadox.org",
-      "points": 429
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "source": "adriankrebs.ch",
+      "points": 394
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "source": "github.com",
+      "points": 315
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "source": "metr.org",
+      "points": 215
     }
   ],
   "aiAnalysis": "",
@@ -89,13 +89,13 @@
   "keywords": [
     "Claude",
     "Agent",
-    "DeepSeek",
+    "LLM",
     "模型",
-    "MCP",
-    "推理"
+    "Anthropic",
+    "开源"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-23",
+  "githubDataDate": "2026-12-24",
   "addStarsSince": null,
-  "generatedAt": "2026-12-23T05:40:38.449Z"
+  "generatedAt": "2026-12-24T05:43:20.292Z"
 }

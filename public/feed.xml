@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-24</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Claude</category><category>Agent</category><category>LLM</category><category>模型</category><category>Anthropic</category><category>开源</category>
+      <description></description>
+    </item>
     <item>
       <title>每日科技简报 2026-12-23</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -158,14 +166,6 @@
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <category>Claude</category><category>Agent</category>
       <description>今天的热度透露出一个转向：AI 正从“能力竞赛”进入“责任与制度”的讨论层面。GitHub 榜单上，thesysdev/openui 以 16772 星、日增 222 推进“生成式 UI 开放标准”，说明前端正在从手写界面走向由模型生成的界面；mattpocock/skills 单日新增 743 星，则印证 agent 的技能目录正在被当作工程资产整理。但更值得琢磨的是 HN 上的信号：警察秘密部署 AI 大规模监控（252 分）、生成式 AI 带来的“智识债务”（231 分）、高盛观察到 AI 开始替代美国岗位的早期迹象（113 分）。三条话题分属隐私、认知与就业，指向同一个隐忧——AI 落地速度已快过配套的问责机制。以“智识债务”为例，当团队依赖模型产出代码与文档，短期效率提升换来的是长期理解力赤字，这比任何单点工具选型都更难偿还。值得关注的细节是 openui：它把生成式 UI 抽象为标准，而非锁定在某家产品里，这种“先定接口再谈实现”的做法，恰好是应对不确定性的稳妥姿势。给开发者的建议：在引入任何 AI 生成环节时，同步记录“为什么这样生成”的决策依据与人工复核点，让可追溯性成为流程的默认配置，而不是事后补救。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-12-03</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Agent</category><category>模型</category><category>Claude</category><category>Anthropic</category><category>OpenAI</category><category>LLM</category>
-      <description>今天的热度中心从“怎么调模型”转向了“怎么让软件被 agent 真正调用”。CLI-Anything 单日新增 577、总量达到 70017 星，其野心写得很直白：让所有软件都成为 agent 原生；cursor/plugins 也以 21118 星和 232 的日增表明，插件与技能正在从社区自发走向官方规范化。另一条线索是成本与自持：minimind 两小时从零训出 64M 小模型，累计 74861 星，提醒人们并非所有任务都需要调用大厂 API。HN 上《The bitter lesson ate your AI factory》（347 分）与“Anthropic 和 OpenAI 应公开内部模型”（544 分）则从两个方向戳同一个痛点——当能力被少数闭源模型垄断，所谓 AI 工厂很可能只是别人的租户。相对值得关注的是 CLI-Anything：它试图把命令行这个最古老的接口变成 agent 的通用入口，若生态跟上，工具接入的边际成本会显著下降。建议开发者本周挑一个自己高频使用的内部工具，先把它包成一条稳定、可幂等重试的 CLI 命令，再考虑接 agent——接口的确定性比模型选型更早决定成败。</description>
     </item>
   </channel>
 </rss>
