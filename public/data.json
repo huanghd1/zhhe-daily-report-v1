@@ -1,101 +1,100 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "githubTrending": [
     {
-      "name": "mlflow/mlflow",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "stars": 29695,
-      "addStars": 14,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 170455,
+      "addStars": 1251,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/mlflow/mlflow",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "rankDelta": null
     },
     {
-      "name": "pydantic/pydantic",
-      "description": "Data validation using Python type hints",
-      "stars": 30269,
-      "addStars": 34,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/pydantic/pydantic",
-      "rankDelta": null
-    },
-    {
-      "name": "apache/kafka",
-      "description": "Apache Kafka - A distributed event streaming platform",
-      "stars": 34488,
-      "addStars": 17,
-      "language": "Java",
-      "languageColor": "#b07219",
-      "url": "https://github.com/apache/kafka",
-      "rankDelta": null
-    },
-    {
-      "name": "solidjs/solid",
-      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
-      "stars": 37229,
-      "addStars": 1,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/solidjs/solid",
-      "rankDelta": null
-    },
-    {
-      "name": "sveltejs/svelte",
-      "description": "web development for the rest of us",
-      "stars": 90272,
-      "addStars": 24,
+      "name": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": 9568,
+      "addStars": 560,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "url": "https://github.com/sveltejs/svelte",
+      "url": "https://github.com/google-gemini/demolab",
+      "rankDelta": null
+    },
+    {
+      "name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 27530,
+      "addStars": 267,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/google/skills",
+      "rankDelta": null
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 12505,
+      "addStars": 1669,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "rankDelta": null
+    },
+    {
+      "name": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars": 129502,
+      "addStars": 422,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/earendil-works/pi",
       "rankDelta": null
     }
   ],
   "aiNews": [
     {
-      "title": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "vectorwire.ai",
+      "points": 1146
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
       "source": "news.ycombinator.com",
-      "points": 1594
+      "points": 123
     },
     {
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "source": "notebookcheck.net",
-      "points": 573
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "rockdesk.io",
+      "points": 102
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "adriankrebs.ch",
-      "points": 394
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source": "404media.co",
+      "points": 64
     },
     {
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "github.com",
-      "points": 315
-    },
-    {
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "source": "metr.org",
-      "points": 215
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "source": "thewalrus.ca",
+      "points": 49
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
-    "Claude",
     "Agent",
-    "LLM",
     "模型",
+    "GPU",
     "Anthropic",
-    "开源"
+    "LLM"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-24",
+  "githubDataDate": "2026-12-25",
   "addStarsSince": null,
-  "generatedAt": "2026-12-24T05:43:20.292Z"
+  "generatedAt": "2026-12-25T05:33:17.868Z"
 }

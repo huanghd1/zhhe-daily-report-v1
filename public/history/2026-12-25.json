@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "githubTrending": [
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 170455,
+      "addStars": 1251,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "rankDelta": null
+    },
+    {
+      "name": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": 9568,
+      "addStars": 560,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "url": "https://github.com/google-gemini/demolab",
+      "rankDelta": null
+    },
+    {
+      "name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 27530,
+      "addStars": 267,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/google/skills",
+      "rankDelta": null
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 12505,
+      "addStars": 1669,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "rankDelta": null
+    },
+    {
+      "name": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "stars": 129502,
+      "addStars": 422,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/earendil-works/pi",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "vectorwire.ai",
+      "points": 1146
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "source": "news.ycombinator.com",
+      "points": 123
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "source": "rockdesk.io",
+      "points": 102
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "source": "404media.co",
+      "points": 64
+    },
+    {
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "source": "thewalrus.ca",
+      "points": 49
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Agent",
+    "模型",
+    "GPU",
+    "Anthropic",
+    "LLM"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-25",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-25T05:33:17.868Z"
+}

@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-25</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agent</category><category>模型</category><category>GPU</category><category>Anthropic</category><category>LLM</category>
+      <description></description>
+    </item>
     <item>
       <title>每日科技简报 2026-12-24</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -158,14 +166,6 @@
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
       <category>Claude</category><category>Agent</category><category>LLM</category>
       <description>今天的榜单里，mattpocock/skills 以近 34 万星、日增 694 的成绩格外醒目，它其实是一份直接来自作者 .agents 目录的工程师技能配置，说明社区已把“代理的作业手册”当作可复用、可版本化的资产在传播和挑选。另一个值得盯的项目是 ravindu644/Droidspaces-OSS：3190 星、日增 135，用类 LXC 的轻量容器在 Android 上原生运行完整 Linux 发行版，主打零性能损失，这属于把桌面级开发环境塞进移动设备的工程尝试，取舍点在于隔离强度与启动开销。AI 侧，HN 上 Claude 仍被旧越狱手法攻破（343 分）提示对齐并非一劳永逸，而有人用汇编让 LLM 写出 C64 第一人称 3D 游戏（114 分），说明模型在极端受限平台上也开始产出可运行代码。两者对照，一边是绕过约束，一边是在硬约束下求解。给开发者的建议：与其追逐 star 数，不如把这类“技能目录”当成起点，自己维护一份小而精的代理操作清单，并定期用已知越狱样例回归测试，避免把模型产出直接当作可信输入。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-12-04</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Claude</category><category>Agent</category>
-      <description>今天的热度透露出一个转向：AI 正从“能力竞赛”进入“责任与制度”的讨论层面。GitHub 榜单上，thesysdev/openui 以 16772 星、日增 222 推进“生成式 UI 开放标准”，说明前端正在从手写界面走向由模型生成的界面；mattpocock/skills 单日新增 743 星，则印证 agent 的技能目录正在被当作工程资产整理。但更值得琢磨的是 HN 上的信号：警察秘密部署 AI 大规模监控（252 分）、生成式 AI 带来的“智识债务”（231 分）、高盛观察到 AI 开始替代美国岗位的早期迹象（113 分）。三条话题分属隐私、认知与就业，指向同一个隐忧——AI 落地速度已快过配套的问责机制。以“智识债务”为例，当团队依赖模型产出代码与文档，短期效率提升换来的是长期理解力赤字，这比任何单点工具选型都更难偿还。值得关注的细节是 openui：它把生成式 UI 抽象为标准，而非锁定在某家产品里，这种“先定接口再谈实现”的做法，恰好是应对不确定性的稳妥姿势。给开发者的建议：在引入任何 AI 生成环节时，同步记录“为什么这样生成”的决策依据与人工复核点，让可追溯性成为流程的默认配置，而不是事后补救。</description>
     </item>
   </channel>
 </rss>

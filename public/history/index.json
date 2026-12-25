@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-25",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Agent",
+      "模型",
+      "GPU",
+      "Anthropic",
+      "LLM"
+    ],
+    "head": ""
+  },
+  {
     "date": "2026-12-24",
     "repos": 5,
     "news": 5,
