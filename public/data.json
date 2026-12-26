@@ -1,100 +1,101 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "githubTrending": [
     {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 170455,
-      "addStars": 1251,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 78190,
+      "addStars": 2375,
+      "language": "Dart",
+      "languageColor": "#00b4ab",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "rankDelta": null
     },
     {
       "name": "google-gemini/demolab",
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "stars": 9568,
-      "addStars": 560,
+      "stars": 10308,
+      "addStars": 870,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "url": "https://github.com/google-gemini/demolab",
+      "rankDelta": 0
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": 61345,
+      "addStars": 469,
+      "language": "Go",
+      "languageColor": "#00add8",
+      "url": "https://github.com/alibaba/open-code-review",
       "rankDelta": null
     },
     {
-      "name": "google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 27530,
-      "addStars": 267,
+      "name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "stars": 30380,
+      "addStars": 69,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/google/skills",
+      "url": "https://github.com/mlflow/mlflow",
       "rankDelta": null
     },
     {
-      "name": "NVIDIA/NOCA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "stars": 12505,
-      "addStars": 1669,
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 171986,
+      "addStars": 1962,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "rankDelta": null
-    },
-    {
-      "name": "earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 129502,
-      "addStars": 422,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/earendil-works/pi",
-      "rankDelta": null
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "rankDelta": -4
     }
   ],
   "aiNews": [
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "vectorwire.ai",
-      "points": 1146
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "source": "twitter.com",
+      "points": 286
     },
     {
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
       "source": "news.ycombinator.com",
-      "points": 123
+      "points": 280
     },
     {
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-      "source": "rockdesk.io",
-      "points": 102
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "lesswrong.com",
+      "points": 150
     },
     {
-      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
-      "source": "404media.co",
-      "points": 64
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "source": "artificialanalysis.ai",
+      "points": 77
     },
     {
-      "title": "I'm an AI Researcher. I Had AI Psychosis",
-      "url": "https://thewalrus.ca/ai-psychosis/",
-      "source": "thewalrus.ca",
-      "points": 49
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "source": "blog.remote-mcp.com",
+      "points": 73
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
+    "LLM",
+    "Claude",
+    "Anthropic",
     "Agent",
     "模型",
-    "GPU",
-    "Anthropic",
-    "LLM"
+    "OpenAI"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-25",
+  "githubDataDate": "2026-12-26",
   "addStarsSince": null,
-  "generatedAt": "2026-12-25T05:33:17.868Z"
+  "generatedAt": "2026-12-26T05:29:12.789Z"
 }

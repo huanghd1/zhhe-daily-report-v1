@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-26</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <category>LLM</category><category>Claude</category><category>Anthropic</category><category>Agent</category><category>模型</category><category>OpenAI</category>
+      <description></description>
+    </item>
     <item>
       <title>每日科技简报 2026-12-25</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -158,14 +166,6 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <category>Claude</category><category>Anthropic</category><category>Agent</category><category>LLM</category><category>OpenAI</category><category>DeepSeek</category>
       <description>今天榜单最值得琢磨的一组对照，是“纪律”与“工具”两条线。Infisical 以 32135 stars、日增 499 挤进前列，它做的是 secrets、证书、访问权限和 AI Agent 的凭证托管——AI 开始拥有独立身份后，“谁能拿到什么密钥”成了硬需求，这类基础设施正在被重新拉回视野。另一头，unsloth 拿到 81334 stars、日增 181，本地 UI 一口气支持 GGUF、MLX、Qwen4、DeepSeek-V4.1 等一串格式和模型，说明本地跑模型、自己训练的门槛还在被压低。AI 侧，Anthropic 与 OpenAI 罕见地就密码学进展发联合声明（HN 1050 分），同时 lesswrong 上出现“Anthropic is not living up to its ideals”（339 分）的批评——一边是安全合作，一边是对其行为准则的质疑，恰是前沿实验室最难平衡的两端。给开发者的建议：项目选型时把“凭证与权限治理”当作第一类需求，先问清楚密钥放哪、谁能读、AI Agent 是否有独立身份，再谈功能，这类问题一旦踩坑，补救成本远高于提前设计。</description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-12-05</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-05</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Claude</category><category>Agent</category><category>LLM</category>
-      <description>今天的榜单里，mattpocock/skills 以近 34 万星、日增 694 的成绩格外醒目，它其实是一份直接来自作者 .agents 目录的工程师技能配置，说明社区已把“代理的作业手册”当作可复用、可版本化的资产在传播和挑选。另一个值得盯的项目是 ravindu644/Droidspaces-OSS：3190 星、日增 135，用类 LXC 的轻量容器在 Android 上原生运行完整 Linux 发行版，主打零性能损失，这属于把桌面级开发环境塞进移动设备的工程尝试，取舍点在于隔离强度与启动开销。AI 侧，HN 上 Claude 仍被旧越狱手法攻破（343 分）提示对齐并非一劳永逸，而有人用汇编让 LLM 写出 C64 第一人称 3D 游戏（114 分），说明模型在极端受限平台上也开始产出可运行代码。两者对照，一边是绕过约束，一边是在硬约束下求解。给开发者的建议：与其追逐 star 数，不如把这类“技能目录”当成起点，自己维护一份小而精的代理操作清单，并定期用已知越狱样例回归测试，避免把模型产出直接当作可信输入。</description>
     </item>
   </channel>
 </rss>
