@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-27",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "模型",
+      "Claude",
+      "Agent",
+      "LLM"
+    ],
+    "head": ""
+  },
+  {
     "date": "2026-12-26",
     "repos": 5,
     "news": 5,
