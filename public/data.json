@@ -1,99 +1,99 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "githubTrending": [
     {
       "name": "Thysrael/Horizon",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "stars": 19872,
-      "addStars": 1276,
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 21538,
+      "addStars": 1579,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/Thysrael/Horizon",
-      "rankDelta": null
+      "rankDelta": 0
     },
     {
       "name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 8196,
-      "addStars": 512,
+      "stars": 9454,
+      "addStars": 770,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rankDelta": 0
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 127311,
+      "addStars": 1913,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/Panniantong/Agent-Reach",
       "rankDelta": null
     },
     {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 173219,
-      "addStars": 1299,
+      "name": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "stars": 8269,
+      "addStars": 675,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "rankDelta": 2
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "rankDelta": null
     },
     {
       "name": "google/or-tools",
       "description": "Google's Operations Research tools:",
-      "stars": 15437,
-      "addStars": 207,
+      "stars": 16111,
+      "addStars": 649,
       "language": "C++",
       "languageColor": "#f34b7d",
       "url": "https://github.com/google/or-tools",
-      "rankDelta": null
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 13168,
-      "addStars": 1380,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "rankDelta": null
+      "rankDelta": -1
     }
   ],
   "aiNews": [
     {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "twitter.com",
+      "points": 699
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "nippon.com",
+      "points": 540
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "epoch.ai",
-      "points": 895
+      "points": 387
     },
     {
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "science.org",
-      "points": 199
-    },
-    {
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "url": "https://news.ycombinator.com/item?id=51063812",
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
       "source": "news.ycombinator.com",
-      "points": 169
+      "points": 285
     },
     {
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "biometricupdate.com",
-      "points": 118
-    },
-    {
-      "title": "If AI is so good, why is no one using it?",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
-      "source": "theguardian.com",
-      "points": 33
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "ft.com",
+      "points": 210
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
-    "模型",
     "Claude",
+    "Anthropic",
     "Agent",
-    "LLM"
+    "GPU"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-27",
+  "githubDataDate": "2026-12-28",
   "addStarsSince": null,
-  "generatedAt": "2026-12-27T05:17:30.912Z"
+  "generatedAt": "2026-12-28T05:48:48.249Z"
 }

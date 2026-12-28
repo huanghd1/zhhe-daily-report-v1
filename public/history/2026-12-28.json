@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-28",
+  "githubTrending": [
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 21538,
+      "addStars": 1579,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/Thysrael/Horizon",
+      "rankDelta": 0
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 9454,
+      "addStars": 770,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rankDelta": 0
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 127311,
+      "addStars": 1913,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "rankDelta": null
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "stars": 8269,
+      "addStars": 675,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "rankDelta": null
+    },
+    {
+      "name": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "stars": 16111,
+      "addStars": 649,
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "url": "https://github.com/google/or-tools",
+      "rankDelta": -1
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "twitter.com",
+      "points": 699
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "nippon.com",
+      "points": 540
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "epoch.ai",
+      "points": 387
+    },
+    {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "source": "news.ycombinator.com",
+      "points": 285
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "ft.com",
+      "points": 210
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Claude",
+    "Anthropic",
+    "Agent",
+    "GPU"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-28",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-28T05:48:48.249Z"
+}
