@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-29",
+  "githubTrending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 11467,
+      "addStars": 1492,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rankDelta": 1
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 22998,
+      "addStars": 1853,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/Thysrael/Horizon",
+      "rankDelta": -1
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": 4256,
+      "addStars": 841,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rankDelta": null
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 28768,
+      "addStars": 1546,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rankDelta": null
+    },
+    {
+      "name": "NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "stars": 8829,
+      "addStars": 680,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/NVIDIA/warp",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "twitter.com",
+      "points": 1960
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "github.com",
+      "points": 871
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "edison-land.github.io",
+      "points": 480
+    },
+    {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "source": "somebodygpt.com",
+      "points": 387
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "support.claude.com",
+      "points": 369
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Agent",
+    "Claude",
+    "Anthropic",
+    "开源",
+    "GPU"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-29",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-29T06:48:01.794Z"
+}

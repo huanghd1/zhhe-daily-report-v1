@@ -1,99 +1,100 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "githubTrending": [
-    {
-      "name": "Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "stars": 21538,
-      "addStars": 1579,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/Thysrael/Horizon",
-      "rankDelta": 0
-    },
     {
       "name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 9454,
-      "addStars": 770,
+      "stars": 11467,
+      "addStars": 1492,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "rankDelta": 0
+      "rankDelta": 1
     },
     {
-      "name": "Panniantong/Agent-Reach",
-      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 127311,
-      "addStars": 1913,
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 22998,
+      "addStars": 1853,
       "language": "Python",
       "languageColor": "#3572a5",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "rankDelta": null
-    },
-    {
-      "name": "sergebulaev/linkedin-skills",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 8269,
-      "addStars": 675,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/sergebulaev/linkedin-skills",
-      "rankDelta": null
-    },
-    {
-      "name": "google/or-tools",
-      "description": "Google's Operations Research tools:",
-      "stars": 16111,
-      "addStars": 649,
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "url": "https://github.com/google/or-tools",
+      "url": "https://github.com/Thysrael/Horizon",
       "rankDelta": -1
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": 4256,
+      "addStars": 841,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rankDelta": null
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 28768,
+      "addStars": 1546,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rankDelta": null
+    },
+    {
+      "name": "NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "stars": 8829,
+      "addStars": 680,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/NVIDIA/warp",
+      "rankDelta": null
     }
   ],
   "aiNews": [
     {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
       "source": "twitter.com",
-      "points": 699
+      "points": 1960
     },
     {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "source": "nippon.com",
-      "points": 540
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "github.com",
+      "points": 871
     },
     {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "epoch.ai",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "edison-land.github.io",
+      "points": 480
+    },
+    {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "source": "somebodygpt.com",
       "points": 387
     },
     {
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "url": "https://news.ycombinator.com/item?id=51080871",
-      "source": "news.ycombinator.com",
-      "points": 285
-    },
-    {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "source": "ft.com",
-      "points": 210
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "support.claude.com",
+      "points": 369
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
+    "Agent",
     "Claude",
     "Anthropic",
-    "Agent",
+    "开源",
     "GPU"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-28",
+  "githubDataDate": "2026-12-29",
   "addStarsSince": null,
-  "generatedAt": "2026-12-28T05:48:48.249Z"
+  "generatedAt": "2026-12-29T06:48:01.794Z"
 }
