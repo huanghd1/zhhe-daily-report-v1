@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-30",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Claude",
+      "Agent",
+      "Anthropic",
+      "开源",
+      "GPU",
+      "安全"
+    ],
+    "head": ""
+  },
+  {
     "date": "2026-12-29",
     "repos": 5,
     "news": 5,

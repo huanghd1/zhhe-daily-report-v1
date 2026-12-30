@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-30",
+  "githubTrending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 13572,
+      "addStars": 2086,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rankDelta": 0
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 30787,
+      "addStars": 2508,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "rankDelta": 2
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 24059,
+      "addStars": 1197,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/Thysrael/Horizon",
+      "rankDelta": -1
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": 5408,
+      "addStars": 1877,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "rankDelta": -1
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "stars": 8193,
+      "addStars": 295,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/shinyobjectz/raea",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "twitter.com",
+      "points": 928
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "notebookcheck.net",
+      "points": 704
+    },
+    {
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "osano.ai",
+      "points": 670
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "theverge.com",
+      "points": 642
+    },
+    {
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "source": "reddit.com",
+      "points": 199
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Claude",
+    "Agent",
+    "Anthropic",
+    "开源",
+    "GPU",
+    "安全"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-30",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-30T05:52:10.349Z"
+}
