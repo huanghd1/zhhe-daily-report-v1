@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2026-12-31</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Agent</category><category>Anthropic</category><category>Claude</category><category>LLM</category>
+      <description></description>
+    </item>
     <item>
       <title>每日科技简报 2026-12-30</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -158,14 +166,6 @@
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <category>Agent</category><category>开源</category><category>Claude</category><category>模型</category><category>Anthropic</category><category>DeepSeek</category>
       <description></description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-12-10</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Claude</category><category>Agent</category><category>Anthropic</category><category>DeepSeek</category><category>模型</category><category>开源</category>
-      <description>今天的信号更偏向 agent 的上下文管理与部署效率。context-mode 已有 35692 stars、日增 438，思路很直接：把工具输出挡在编码 agent 的上下文窗口之外，改用沙箱加 SQLite FTS5 检索，宣称上下文字节数减少 99%，并且兼容 Claude Code、Codex、Gemini CLI 等十余种 agent，零遥测。agent 越会自动调用工具，输出越容易把上下文撑满、把注意力冲淡，这类外置记忆层的价值就从一个工程技巧变成刚需。magnitude 今日再涨 1750 stars、总数 15843，昨天的本地推理路线仍在加速，说明低成本跑模型已成稳定需求而非一时热度。AI 侧值得注意的是 AISI 称 Kimi K3.1 Pro 在其新网络靶场上表现与 Claude Mythos 5 相当，HN 432 分，配合 BBC 报道 Anthropic 试图阻止 Claude 被用于破解安全系统，模型能力的评价正从通用榜单转向实际攻防场景。给开发者的建议：先把 agent 的工具调用输出做隔离存储，再谈上下文扩容，否则堆再长的窗口也只是在稀释关键信息。</description>
     </item>
   </channel>
 </rss>

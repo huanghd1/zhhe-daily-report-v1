@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-31",
+  "githubTrending": [
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 33156,
+      "addStars": 2574,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/cursor/plugins",
+      "rankDelta": null
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 15076,
+      "addStars": 2326,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rankDelta": -1
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 362696,
+      "addStars": 1689,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/mattpocock/skills",
+      "rankDelta": null
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "stars": 46897,
+      "addStars": 495,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "rankDelta": null
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars": 134217,
+      "addStars": 1065,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/pbakaus/impeccable",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "jonathanlhuang.com",
+      "points": 895
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "nytimes.com",
+      "points": 498
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "source": "reddit.com",
+      "points": 333
+    },
+    {
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "source": "natesilver.net",
+      "points": 185
+    },
+    {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "source": "declauding.org",
+      "points": 118
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Agent",
+    "Anthropic",
+    "Claude",
+    "LLM"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2026-12-31",
+  "addStarsSince": null,
+  "generatedAt": "2026-12-31T05:53:10.787Z"
+}

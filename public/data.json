@@ -1,101 +1,99 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "githubTrending": [
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 33156,
+      "addStars": 2574,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/cursor/plugins",
+      "rankDelta": null
+    },
     {
       "name": "0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 13572,
-      "addStars": 2086,
+      "stars": 15076,
+      "addStars": 2326,
       "language": "Python",
       "languageColor": "#3572a5",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "rankDelta": 0
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 30787,
-      "addStars": 2508,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "rankDelta": 2
-    },
-    {
-      "name": "Thysrael/Horizon",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "stars": 24059,
-      "addStars": 1197,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/Thysrael/Horizon",
       "rankDelta": -1
     },
     {
-      "name": "thisnick/agent-wechat",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "stars": 5408,
-      "addStars": 1877,
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 362696,
+      "addStars": 1689,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/mattpocock/skills",
+      "rankDelta": null
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "stars": 46897,
+      "addStars": 495,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "rankDelta": null
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars": 134217,
+      "addStars": 1065,
       "language": "Rust",
       "languageColor": "#dea584",
-      "url": "https://github.com/thisnick/agent-wechat",
-      "rankDelta": -1
-    },
-    {
-      "name": "shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "stars": 8193,
-      "addStars": 295,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "url": "https://github.com/shinyobjectz/raea",
+      "url": "https://github.com/pbakaus/impeccable",
       "rankDelta": null
     }
   ],
   "aiNews": [
     {
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "source": "twitter.com",
-      "points": 928
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "jonathanlhuang.com",
+      "points": 895
     },
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "source": "notebookcheck.net",
-      "points": 704
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "nytimes.com",
+      "points": 498
     },
     {
-      "title": "Why Anthropic is a bad company",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "osano.ai",
-      "points": 670
-    },
-    {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "source": "theverge.com",
-      "points": 642
-    },
-    {
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "reddit.com",
-      "points": 199
+      "points": 333
+    },
+    {
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "source": "natesilver.net",
+      "points": 185
+    },
+    {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "source": "declauding.org",
+      "points": 118
     }
   ],
   "aiAnalysis": "",
   "analysisStatus": "unavailable",
   "keywords": [
-    "Claude",
     "Agent",
     "Anthropic",
-    "开源",
-    "GPU",
-    "安全"
+    "Claude",
+    "LLM"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2026-12-30",
+  "githubDataDate": "2026-12-31",
   "addStarsSince": null,
-  "generatedAt": "2026-12-30T05:52:10.349Z"
+  "generatedAt": "2026-12-31T05:53:10.787Z"
 }
