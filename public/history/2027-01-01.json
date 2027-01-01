@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-01",
+  "githubTrending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 16154,
+      "addStars": 1260,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "rankDelta": 1
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 363799,
+      "addStars": 1489,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/mattpocock/skills",
+      "rankDelta": 1
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": 56090,
+      "addStars": 207,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "rankDelta": null
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 90734,
+      "addStars": 968,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/opendatalab/MinerU",
+      "rankDelta": null
+    },
+    {
+      "name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "stars": 43101,
+      "addStars": 152,
+      "language": "Python",
+      "languageColor": "#3572a5",
+      "url": "https://github.com/soxoj/maigret",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "github.com",
+      "points": 1350
+    },
+    {
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "source": "tamilguardian.com",
+      "points": 507
+    },
+    {
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "source": "twitter.com",
+      "points": 381
+    },
+    {
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "source": "247wallst.com",
+      "points": 257
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "news.ycombinator.com",
+      "points": 257
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Agent",
+    "Claude",
+    "Anthropic",
+    "OpenAI",
+    "LLM",
+    "安全"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2027-01-01",
+  "addStarsSince": null,
+  "generatedAt": "2027-01-01T06:18:34.688Z"
+}
