@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-02",
+  "githubTrending": [
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "stars": 9939,
+      "addStars": 1564,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "rankDelta": null
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 365131,
+      "addStars": 1051,
+      "language": "Shell",
+      "languageColor": "#89e051",
+      "url": "https://github.com/mattpocock/skills",
+      "rankDelta": 0
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228564,
+      "addStars": 909,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "rankDelta": null
+    },
+    {
+      "name": "t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "stars": 7056,
+      "addStars": 124,
+      "language": "Go",
+      "languageColor": "#00add8",
+      "url": "https://github.com/t8y2/motty",
+      "rankDelta": null
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "stars": 42552,
+      "addStars": 45,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "rankDelta": null
+    }
+  ],
+  "aiNews": [
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "news.ycombinator.com",
+      "points": 480
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "thereader.mitpress.mit.edu",
+      "points": 445
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "timjansen.id",
+      "points": 341
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "lesswrong.com",
+      "points": 284
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "arxiv.org",
+      "points": 188
+    }
+  ],
+  "aiAnalysis": "",
+  "analysisStatus": "unavailable",
+  "keywords": [
+    "Agent",
+    "Claude",
+    "模型",
+    "MCP",
+    "GPU",
+    "Rust"
+  ],
+  "githubSource": "trending",
+  "githubDataDate": "2027-01-02",
+  "addStarsSince": null,
+  "generatedAt": "2027-01-02T05:43:16.912Z"
+}

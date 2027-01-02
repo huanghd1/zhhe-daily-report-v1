@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-02",
+    "repos": 5,
+    "news": 5,
+    "keywords": [
+      "Agent",
+      "Claude",
+      "模型",
+      "MCP",
+      "GPU",
+      "Rust"
+    ],
+    "head": ""
+  },
+  {
     "date": "2027-01-01",
     "repos": 5,
     "news": 5,

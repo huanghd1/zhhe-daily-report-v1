@@ -1,87 +1,87 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "githubTrending": [
     {
-      "name": "0x0funky/agent-sprite-forge",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 16154,
-      "addStars": 1260,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "rankDelta": 1
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "stars": 9939,
+      "addStars": 1564,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "rankDelta": null
     },
     {
       "name": "mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 363799,
-      "addStars": 1489,
+      "stars": 365131,
+      "addStars": 1051,
       "language": "Shell",
       "languageColor": "#89e051",
       "url": "https://github.com/mattpocock/skills",
-      "rankDelta": 1
+      "rankDelta": 0
     },
     {
-      "name": "KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "stars": 56090,
-      "addStars": 207,
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228564,
+      "addStars": 909,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "url": "https://github.com/KeygraphHQ/shannon",
+      "url": "https://github.com/firecrawl/firecrawl",
       "rankDelta": null
     },
     {
-      "name": "opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": 90734,
-      "addStars": 968,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/opendatalab/MinerU",
+      "name": "t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "stars": 7056,
+      "addStars": 124,
+      "language": "Go",
+      "languageColor": "#00add8",
+      "url": "https://github.com/t8y2/motty",
       "rankDelta": null
     },
     {
-      "name": "soxoj/maigret",
-      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
-      "stars": 43101,
-      "addStars": 152,
-      "language": "Python",
-      "languageColor": "#3572a5",
-      "url": "https://github.com/soxoj/maigret",
+      "name": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "stars": 42552,
+      "addStars": 45,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "url": "https://github.com/AlexsJones/llmfit",
       "rankDelta": null
     }
   ],
   "aiNews": [
     {
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "github.com",
-      "points": 1350
-    },
-    {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "source": "tamilguardian.com",
-      "points": 507
-    },
-    {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "source": "twitter.com",
-      "points": 381
-    },
-    {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "source": "247wallst.com",
-      "points": 257
-    },
-    {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
       "source": "news.ycombinator.com",
-      "points": 257
+      "points": 480
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "thereader.mitpress.mit.edu",
+      "points": 445
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "timjansen.id",
+      "points": 341
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "lesswrong.com",
+      "points": 284
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "source": "arxiv.org",
+      "points": 188
     }
   ],
   "aiAnalysis": "",
@@ -89,13 +89,13 @@
   "keywords": [
     "Agent",
     "Claude",
-    "Anthropic",
-    "OpenAI",
-    "LLM",
-    "安全"
+    "模型",
+    "MCP",
+    "GPU",
+    "Rust"
   ],
   "githubSource": "trending",
-  "githubDataDate": "2027-01-01",
+  "githubDataDate": "2027-01-02",
   "addStarsSince": null,
-  "generatedAt": "2027-01-01T06:18:34.688Z"
+  "generatedAt": "2027-01-02T05:43:16.912Z"
 }

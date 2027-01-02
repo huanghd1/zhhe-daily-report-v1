@@ -5,8 +5,16 @@
     <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
     <description>每天北京时间 08:00 更新的技术简报</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://huanghd1.github.io/zhhe-daily-report-v1/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>每日科技简报 2027-01-02</title>
+      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
+      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <category>Agent</category><category>Claude</category><category>模型</category><category>MCP</category><category>GPU</category><category>Rust</category>
+      <description></description>
+    </item>
     <item>
       <title>每日科技简报 2027-01-01</title>
       <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
@@ -157,14 +165,6 @@
       <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
       <category>Agent</category><category>Claude</category><category>安全</category><category>Anthropic</category><category>MCP</category><category>开源</category>
-      <description></description>
-    </item>
-    <item>
-      <title>每日科技简报 2026-12-12</title>
-      <link>https://huanghd1.github.io/zhhe-daily-report-v1/</link>
-      <guid isPermaLink="false">https://huanghd1.github.io/zhhe-daily-report-v1/#2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <category>Claude</category><category>Agent</category><category>OpenAI</category><category>DeepSeek</category><category>LLM</category><category>模型</category>
       <description></description>
     </item>
   </channel>
